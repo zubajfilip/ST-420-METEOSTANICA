@@ -160,6 +160,17 @@ Na fotkách je vidieť:
 - **ESP32 doska:** vo vnútri krabičky (cez priesvitnú stenu vidno lištu pinov).
 - **Napájanie:** USB kábel vychádza z ľavej strany krabičky.
 
+### Ovládanie (4 tlačidlá + enkodér)
+
+| Ovládací prvok | Funkcia |
+|----------------|---------|
+| **K1** | teplota a vlhkosť vonku a vnútri (2× DHT22) |
+| **K2** | predpoveď počasia z OpenWeather API pre okresné mesto nastavené v Settings |
+| **K3** | Settings – enkodérom sa vyberá jedno z 2 nastavení: okresné mesto a čas screensaveru |
+| **K4** | v Settings potvrdí výber (rovnako ako stlačenie enkodéra), zo screensaveru vráti na K1; inak zatiaľ bez vlastnej funkcie – rezerva na ďalšiu funkciu |
+| **Enkodér – otáčanie** | pohyb v menu Settings, prebudenie zo screensaveru |
+| **Enkodér – stlačenie** | potvrdenie v Settings (to isté ako K4) |
+
 ## 🧾 Zoznam súčiastok (BOM)
 
 | # | Súčiastka | Typ / parametre | Ks | Pripojenie | Stav |
@@ -171,8 +182,8 @@ Na fotkách je vidieť:
 | 5 | Krabička | plastová dóza s vekom | 1 | – | ✅ |
 | 6 | Káble | dupont / prepojovacie vodiče, izolačná páska, skrutky M3 | – | – | ✅ |
 | 7 | Napájanie | USB kábel + 5 V adaptér alebo PC | 1 | micro-USB / USB-C na doske | ✅ |
-| 8 | Senzor teploty a vlhkosti | DHT22 (AM2302) | 2 | jednovodičová zbernica | ⚠️ zatiaľ nezapojené (hodnoty simulované) |
-| 9 | LED pásik | WS2812B, 5 V | 1 | 1 dátový pin | 🚧 len v prvej verzii firmvéru |
+| 8 | Senzor teploty a vlhkosti | DHT22 (AM2302), 1× dnu, 1× vonku | 2 | jednovodičová zbernica | ⚠️ súčasť zariadenia, ale zatiaľ nefungujú (firmware zobrazuje simulované hodnoty) |
+| 9 | LED pásik | WS2812B, 5 V | 1 | 1 dátový pin | ➖ nie je súčasťou aktuálneho prototypu (len v prvej verzii firmvéru) |
 
 > ✏️ **Doplniť:** presný typ ESP32 dosky (výrobca, micro-USB vs. USB-C), presný typ
 > enkodéra a ceny súčiastok.
