@@ -149,6 +149,11 @@ je na stránke [🔩 Hardvér zariadenia](./hardware.md).
 
 ## Zapojenie ako diagram (Mermaid)
 
+![Zapojenie ESP32 a periférií](../../../img/diagramy/zapojenie-mermaid.png)
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Zapojenie ESP32 a periférií</summary>
+
 ```mermaid
 flowchart LR
     USB["🔌 USB 5 V"] --> ESP
@@ -220,10 +225,17 @@ flowchart LR
     GND --- E_GND
 ```
 
+</details>
+
 ## Princíp zapojenia tlačidiel
 
 Každé tlačidlo spája svoj pin so zemou. Na strane ESP32 je zapnutý interný pull-up,
 takže v pokoji pin číta `HIGH` a pri stlačení `LOW`. Netreba žiadne externé rezistory.
+
+![Princíp zapojenia tlačidiel](../../../img/diagramy/zapojenie-tlacidla.png)
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Princíp zapojenia tlačidiel</summary>
 
 ```mermaid
 flowchart LR
@@ -231,6 +243,8 @@ flowchart LR
     PIN --> BTN["tlačidlo"] --> G["GND"]
     PIN -. "číta HIGH = pustené<br/>LOW = stlačené" .-> FW["firmware<br/>debounce 35 ms"]
 ```
+
+</details>
 
 ## Enkodér – kvadratúrny signál
 
@@ -246,6 +260,11 @@ Podrobnosti: [KNIFE – Spoľahlivý rotary encoder na ESP32](../../../students/
 
 ## Plánované doplnenie (DHT22 + LED pásik)
 
+![Plánované zapojenie DHT22 a LED pásika](../../../img/diagramy/zapojenie-planovane.png)
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Plánované zapojenie DHT22 a LED pásika</summary>
+
 ```mermaid
 flowchart LR
     ESP["ESP32"]
@@ -260,6 +279,8 @@ flowchart LR
     PSU -- "5 V" --- LED
     PSU -- "spoločná GND" --- ESP
 ```
+
+</details>
 
 > ✏️ Piny pre DHT22 a LED pásik sú **návrh** – po zapojení ich treba overiť
 > a zapísať do firmvéru aj do tejto stránky.

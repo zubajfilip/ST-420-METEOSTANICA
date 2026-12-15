@@ -141,5 +141,6 @@ Firmware je v priečinku `firmware/` v koreni repozitára.
 - [🧩 Code Structure](./code-structure.md)
 - [🧰 Used Technologies](./used-technologies.md)
 - [⚙️ Setup Instructions](./setup-instructions.md)
+- [🛠️ Postup zostavenia a spustenia](./postup-zostavenia.md) – krok za krokom od súčiastok po hotové zariadenie
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

@@ -137,6 +137,8 @@ fm_reserved2: ""
 
 # ⚙️ Setup Instructions
 
+> Podrobný postup s montážou do krabičky a riešením problémov: [🛠️ Postup zostavenia a spustenia](./postup-zostavenia.md)
+
 ## Prerequisites
 - [Arduino IDE 2.x](https://www.arduino.cc/en/software)
 - Board package **esp32 by Espressif Systems** (Boards Manager)

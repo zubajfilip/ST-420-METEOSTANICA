@@ -14,6 +14,7 @@ premigrovaný z pôvodného repozitára [MarekVatrt/SMVIT](https://github.com/Ma
 | 🔩 Hardvér, fotky, pinout | [`03-Design/hardware.md`](content/docs/sk/sthdf/ST-420-METEOSTANICA/projects/sdlc/03-Design/hardware.md) |
 | 🔌 Schéma zapojenia | [`03-Design/wiring-diagram.md`](content/docs/sk/sthdf/ST-420-METEOSTANICA/projects/sdlc/03-Design/wiring-diagram.md) |
 | 🔀 Softvérové diagramy (Mermaid) | [`03-Design/software-diagrams.md`](content/docs/sk/sthdf/ST-420-METEOSTANICA/projects/sdlc/03-Design/software-diagrams.md) |
+| 🛠️ Postup zostavenia a spustenia | [`04-Implementation/postup-zostavenia.md`](content/docs/sk/sthdf/ST-420-METEOSTANICA/projects/sdlc/04-Implementation/postup-zostavenia.md) |
 | 🖼️ Obrázky (fotky, schémy) | [`img/`](content/docs/sk/sthdf/ST-420-METEOSTANICA/img/) |
 
 ![Prototyp ESP32 Smart Meteostanice](content/docs/sk/sthdf/ST-420-METEOSTANICA/img/zariadenie-vrch.jpg)

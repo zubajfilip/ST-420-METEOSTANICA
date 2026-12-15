@@ -138,47 +138,52 @@ fm_reserved2: ""
 # 🔀 Softvérové diagramy (firmware)
 
 Diagramy popisujú správanie aktuálneho firmvéru `firmware/temp_kodik/temp_kodik.ino`.
-Všetky sú v Mermaid formáte – GitHub ich vykreslí priamo v náhľade súboru.
+Každý diagram je ako obrázok (`img/diagramy/*.png`, vektorovo aj `*.svg`) a pod ním je jeho zdrojový kód v Mermaid formáte, ktorý sa dá upraviť a znova vygenerovať (napr. na [mermaid.live](https://mermaid.live)).
 
 ## 1. Stavový diagram obrazoviek
 
 Premenná `currentPage` (enum `Page`) určuje, ktorá obrazovka je aktívna.
 
+![Stavový diagram obrazoviek](../../../img/diagramy/stavy-obrazoviek.png)
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Stavový diagram obrazoviek</summary>
+
 ```mermaid
 stateDiagram-v2
     [*] --> SENSORS : setup()
 
-    SENSORS --> WEATHER : K2 (fetch OK)
-    SENSORS --> ERROR : K2 (fetch zlyhal)
-    SENSORS --> SETTINGS : K3
+    state "Aktívne obrazovky" as AKTIVNE {
+        SENSORS --> WEATHER : K2 (OK)
+        SENSORS --> SETTINGS : K3
+        WEATHER --> SENSORS : K1
+        WEATHER --> SETTINGS : K3
+        WEATHER --> ERROR : K2 (chyba)
+        SETTINGS --> SENSORS : K1
+        SETTINGS --> WEATHER : K2 (OK)
+        SETTINGS --> SETTINGS : enkodér / K4
+        ERROR --> SENSORS : K1
+        ERROR --> WEATHER : K2 (OK)
+        ERROR --> SETTINGS : K3
+    }
 
-    WEATHER --> SENSORS : K1
-    WEATHER --> WEATHER : K2 obnoviť
-    WEATHER --> ERROR : K2 (obnova zlyhala)
-    WEATHER --> SETTINGS : K3
-
-    ERROR --> SENSORS : K1
-    ERROR --> WEATHER : K2 opakovať (OK)
-    ERROR --> SETTINGS : K3
-
-    SETTINGS --> SENSORS : K1
-    SETTINGS --> WEATHER : K2 (OK)
-    SETTINGS --> ERROR : K2 (chyba)
-    SETTINGS --> SETTINGS : enkodér / K4
-
-    SENSORS --> SAVER : nečinnosť ≥ timeout
-    WEATHER --> SAVER : nečinnosť ≥ timeout
-    SETTINGS --> SAVER : nečinnosť ≥ timeout
-    ERROR --> SAVER : nečinnosť ≥ timeout
-
+    AKTIVNE --> SAVER : nečinnosť ≥ timeout
     SAVER --> SENSORS : K1 / K4 / SW / otočenie
-    SAVER --> WEATHER : K2
-    SAVER --> SETTINGS : K3
 ```
+
+</details>
+
+> K2 funguje z každej obrazovky rovnako: ak sa predpoveď stiahne, ukáže sa WEATHER, inak ERROR.
+> Zo SAVER vedú K2 a K3 priamo na WEATHER a SETTINGS.
 
 Timeout screensaveru sa nastavuje v Nastaveniach: 10 s, 20 s (predvolené), 60 s alebo Off.
 
 ## 2. Podmenu Nastavení
+
+![Stavy menu Nastavení](../../../img/diagramy/stavy-nastavenia.png)
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Stavy menu Nastavení</summary>
 
 ```mermaid
 stateDiagram-v2
@@ -195,11 +200,18 @@ stateDiagram-v2
     EDIT_VALUE --> MAIN_LIST : K4 / SW (uloží výber)
 ```
 
+</details>
+
 - **Okresné mesto:** 12 miest (Bratislava … Michalovce), použije sa pri sťahovaní predpovede.
 - **Screensaver:** 10 s / 20 s / 60 s / Off.
 - Nastavenia sú len v RAM – po reštarte sa vrátia na predvolené hodnoty.
 
 ## 3. Hlavná slučka `loop()`
+
+![Vývojový diagram hlavnej slučky loop()](../../../img/diagramy/tok-loop.png)
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Vývojový diagram hlavnej slučky loop()</summary>
 
 ```mermaid
 flowchart TD
@@ -240,7 +252,14 @@ flowchart TD
     N --> A
 ```
 
+</details>
+
 ## 4. Prerušenie enkodéra (ISR)
+
+![Vývojový diagram prerušenia enkodéra](../../../img/diagramy/tok-isr-enkoder.png)
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Vývojový diagram prerušenia enkodéra</summary>
 
 ```mermaid
 flowchart TD
@@ -259,10 +278,17 @@ flowchart TD
     Q --> X
 ```
 
+</details>
+
 Fronta `encStepQueue` je chránená `portMUX` (critical section), `loop()` z nej
 vyberá jeden krok za prechod, takže sa žiadne otočenie nestratí ani počas prekresľovania.
 
 ## 5. Sťahovanie predpovede (sekvenčný diagram)
+
+![Sekvenčný diagram sťahovania predpovede](../../../img/diagramy/sekvencia-predpoved.png)
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Sekvenčný diagram sťahovania predpovede</summary>
 
 ```mermaid
 sequenceDiagram
@@ -288,7 +314,14 @@ sequenceDiagram
     end
 ```
 
+</details>
+
 ## 6. Dátový tok
+
+![Dátový tok vo firmvéri](../../../img/diagramy/datovy-tok.png)
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Dátový tok vo firmvéri</summary>
 
 ```mermaid
 flowchart LR
@@ -320,5 +353,7 @@ flowchart LR
     SET --> TFT
     ENC --> SER
 ```
+
+</details>
 
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

@@ -155,6 +155,11 @@ Pôvodná ručne kreslená bloková schéma:
 Plné čiary = súčasti, ktoré sú v prototype zapojené a fungujú. Prerušované = plánované
 alebo rozpracované.
 
+![Bloková schéma](../../../img/diagramy/blokova-schema.png)
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Bloková schéma</summary>
+
 ```mermaid
 flowchart LR
     subgraph IN["Vstupy"]
@@ -196,6 +201,8 @@ flowchart LR
     end
     FUT -.-> ESP
 ```
+
+</details>
 
 Ďalšie diagramy: [🔌 Schéma zapojenia](./wiring-diagram.md) ·
 [🔀 Softvérové diagramy](./software-diagrams.md) · [🔩 Hardvér](./hardware.md)
