@@ -1,3 +1,25 @@
+# ESP32 Smart Meteostanica – ST-099-Priklad
+
+Tímový projekt pre predmet STHDF: smart meteostanica na ESP32 (2× DHT22, TFT
+displej, LED pásik, rotary encoder, predpoveď počasia cez API). Obsah bol
+premigrovaný z pôvodného repozitára [MarekVatrt/SMVIT](https://github.com/MarekVatrt/SMVIT).
+
+| Čo | Kde |
+|---|---|
+| 🧭 Rozcestník deliverables (7 sekcií) | [`content/docs/sk/sthdf/ST-099-Priklad/students/`](content/docs/sk/sthdf/ST-099-Priklad/students/index.md) |
+| 📝 Project Summary | [`students/project-summary`](content/docs/sk/sthdf/ST-099-Priklad/students/project-summary/index.md) |
+| 📚 Knowledge Contribution (KNIFE) | [`students/knowledge-contribution`](content/docs/sk/sthdf/ST-099-Priklad/students/knowledge-contribution/index.md) |
+| 🧱 SDLC dokumentácia | [`projects/sdlc`](content/docs/sk/sthdf/ST-099-Priklad/projects/sdlc/index.md) |
+| 🔌 Firmware (Arduino sketche) | [`firmware/`](firmware/README.md) |
+| 🔩 Hardvér, fotky, pinout | [`03-Design/hardware.md`](content/docs/sk/sthdf/ST-099-Priklad/projects/sdlc/03-Design/hardware.md) |
+| 🔌 Schéma zapojenia | [`03-Design/wiring-diagram.md`](content/docs/sk/sthdf/ST-099-Priklad/projects/sdlc/03-Design/wiring-diagram.md) |
+| 🔀 Softvérové diagramy (Mermaid) | [`03-Design/software-diagrams.md`](content/docs/sk/sthdf/ST-099-Priklad/projects/sdlc/03-Design/software-diagrams.md) |
+| 🖼️ Obrázky (fotky, schémy) | [`img/`](content/docs/sk/sthdf/ST-099-Priklad/img/) |
+
+![Prototyp ESP32 Smart Meteostanice](content/docs/sk/sthdf/ST-099-Priklad/img/zariadenie-vrch.jpg)
+
+---
+
 # STHDF class template 2026-2027
 
 Toto je šablóna repozitára pre predmet **Systémové myslenie v IT a digitálna
