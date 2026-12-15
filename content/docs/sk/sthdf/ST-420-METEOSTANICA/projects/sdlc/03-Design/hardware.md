@@ -167,7 +167,7 @@ Na fotkách je vidieť:
 | **K1** | teplota a vlhkosť vonku a vnútri (2× DHT22) |
 | **K2** | predpoveď počasia z OpenWeather API pre okresné mesto nastavené v Settings |
 | **K3** | Settings – enkodérom sa vyberá jedno z 2 nastavení: okresné mesto a čas screensaveru |
-| **K4** | v Settings potvrdí výber (rovnako ako stlačenie enkodéra), zo screensaveru vráti na K1; inak zatiaľ bez vlastnej funkcie – rezerva na ďalšiu funkciu |
+| **K4** | **potvrdenie** – v Settings potvrdí / uloží výber (rovnako ako stlačenie enkodéra), zo screensaveru vráti na obrazovku senzorov |
 | **Enkodér – otáčanie** | pohyb v menu Settings, prebudenie zo screensaveru |
 | **Enkodér – stlačenie** | potvrdenie v Settings (to isté ako K4) |
 
@@ -204,7 +204,7 @@ Na fotkách je vidieť:
 | Tlačidlo K1 | K1 | GPIO 0 | `INPUT_PULLUP`, aktívne v nule |
 | Tlačidlo K2 | K2 | GPIO 16 | `INPUT_PULLUP` |
 | Tlačidlo K3 | K3 | GPIO 17 | `INPUT_PULLUP` |
-| Tlačidlo K4 | K4 | GPIO 5 | `INPUT_PULLUP` |
+| Tlačidlo K4 (potvrdiť) | K4 | GPIO 5 | `INPUT_PULLUP` |
 | Tlačidlá | GND | GND | spoločná zem |
 | Enkodér | CLK | GPIO 25 | `INPUT_PULLUP` + prerušenie `CHANGE` |
 | Enkodér | DT | GPIO 26 | `INPUT_PULLUP` |

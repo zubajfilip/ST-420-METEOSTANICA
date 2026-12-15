@@ -118,7 +118,7 @@
     <text x="40" y="472">K1 (GPIO 0)  – stránka Senzory</text>
     <text x="40" y="492">K2 (GPIO 16) – predpoveď / obnoviť</text>
     <text x="40" y="512">K3 (GPIO 17) – Nastavenia</text>
-    <text x="40" y="532">K4 (GPIO 5)  – Potvrdiť / Vybrať</text>
+    <text x="40" y="532">K4 (GPIO 5)  – Potvrdenie</text>
     <text x="730" y="450" font-weight="bold">Upozornenia</text>
     <text x="730" y="472">GPIO 0, 2, 5, 15 sú strapping piny –</text>
     <text x="730" y="490">pri resete nedržať K1.</text>
