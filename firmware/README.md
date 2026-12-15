@@ -14,4 +14,4 @@ V sketchoch sú len placeholdery `YOUR_WIFI_SSID`, `YOUR_WIFI_PASSWORD`,
 `YOUR_OPENWEATHER_API_KEY`. Pred nahraním do dosky ich nahraď vlastnými
 hodnotami a **necommituj ich**.
 
-Návod na nahratie: `content/docs/sk/sthdf/ST-099-Priklad/projects/sdlc/04-Implementation/setup-instructions.md`
+Návod na nahratie: `content/docs/sk/sthdf/ST-420-METEOSTANICA/projects/sdlc/04-Implementation/setup-instructions.md`
