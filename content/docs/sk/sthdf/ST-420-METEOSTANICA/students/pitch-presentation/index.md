@@ -170,6 +170,10 @@ fm_reserved2: ""
 
 ![Možný vzhľad](../../img/possible_vyzor.jpg)
 
+Reálny prototyp (december 2026):
+
+![Prototyp meteostanice](../../img/zariadenie-vrch.jpg)
+
 ## ⏱️ Časovanie
 - Max 5–7 minút na prezentáciu
 - 2–3 minúty Q&A

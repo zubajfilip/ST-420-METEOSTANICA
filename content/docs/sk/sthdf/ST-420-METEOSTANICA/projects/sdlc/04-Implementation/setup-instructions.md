@@ -155,7 +155,7 @@ fm_reserved2: ""
    - BTN 1 → GPIO 0, BTN 2 → GPIO 16, BTN 3 → GPIO 17, BTN 4 → GPIO 5 (všetky proti GND)
    - Enkodér: CLK → GPIO 25, DT → GPIO 26, SW → GPIO 33, + → 3.3V, GND → GND
 5. Vyber dosku **ESP32 Dev Module**, port a nahraj (Upload).
-6. Serial Monitor (115200 baud) vypíše `Weather station ready.`
+6. Serial Monitor (115200 baud) vypíše `Ready. Initial CLK=1 DT=1` a pri otáčaní enkodéra `Encoder step: +1`
 
 ## Známe problémy
 - GPIO 0 je boot pin – nedrž BTN 1 pri zapínaní/resete.

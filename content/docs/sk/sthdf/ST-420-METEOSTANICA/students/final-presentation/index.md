@@ -133,30 +133,58 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-420-METEOSTANICA -->
 
-# 🎬 Final Presentation
+# 🎬 Final Presentation – ESP32 Smart Meteostanica
+
+> Osnova finálnej prezentácie. Stav k 2026-12-15 – pred prezentáciou aktualizovať
+> tabuľku stavu a doplniť demo video.
 
 ## 🔖 Stav projektu
-- Stručný update (čo funguje, čo nie)
+
+| Funguje ✅ | Nefunguje / chýba ⚠️ |
+|-----------|----------------------|
+| TFT displej 320×240, stránky Senzory / Predpoveď / Nastavenia / Screensaver | 2× DHT22 – zobrazujú sa simulované hodnoty (konflikt pinov s enkodérom) |
+| 4 tlačidlá K1–K4 a rotary enkodér (prerušenia + debounce) | LED pásik nie je v aktuálnom prototype |
+| Predpoveď z OpenWeather pre 12 okresných miest | nastavenia sa po reštarte nezachovajú |
+| Zostavenie do krabičky, napájanie cez USB | |
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
-1. Business požiadavky
-2. Top Level Architecture
-3. Solution Architecture
-4. Analysis
-5. Design
-6. Implementation
-7. Verification & Testing
-8. Operation
+1. **Business požiadavky** – [Project Summary](../project-summary/index.md), [User Stories](../../projects/sdlc/01-Requirements/user-stories.md)
+2. **Top Level Architecture** – [bloková schéma](../../projects/sdlc/03-Design/architecture-diagram.md)
+3. **Solution Architecture** – [Hardvér](../../projects/sdlc/03-Design/hardware.md), [Schéma zapojenia](../../projects/sdlc/03-Design/wiring-diagram.md)
+4. **Analysis** – [Feasibility Study](../../projects/sdlc/02-Analysis/feasibility-study.md)
+5. **Design** – [Softvérové diagramy](../../projects/sdlc/03-Design/software-diagrams.md), [UI Mockups](../../projects/sdlc/03-Design/ui-mockups.md), [Data Model](../../projects/sdlc/03-Design/data-model.md)
+6. **Implementation** – [Code Structure](../../projects/sdlc/04-Implementation/code-structure.md), firmware v `firmware/`
+7. **Verification & Testing** – [Test Cases](../../projects/sdlc/05-Testing/test-cases.md), [Test Results](../../projects/sdlc/05-Testing/test-results.md)
+8. **Operation** – [User Guide](../../projects/sdlc/08-Documentation/user-guide.md)
 
 ## 🏆 Finálny produkt
-- Čo tím reálne dodal
-- Ako to vyzerá (screenshoty, demo, repo link)
+- Fyzický prototyp meteostanice v krabičke:
+
+| Zhora | Z boku |
+|---|---|
+| ![Prototyp zhora](../../img/zariadenie-vrch.jpg) | ![Prototyp z boku](../../img/zariadenie-bok.jpg) |
+
+- Repozitár: [github.com/zubajfilip/ST-420-METEOSTANICA](https://github.com/zubajfilip/ST-420-METEOSTANICA)
+- ✏️ Doplniť: demo video a fotky obrazoviek na zapnutom zariadení.
 
 ## 🧭 Porovnanie s Project Summary
-- Čo sme plánovali vs. čo sme naozaj dodali
 
-## ⏱️ Časovanie
-- 10–12 minút prezentácia + Q&A
+| Plánované | Dodané |
+|-----------|--------|
+| 2× DHT22 dnu / vonku | senzory osadené, zatiaľ nefunkčné |
+| Predpoveď cez API | ✅ OpenWeather, výber mesta v nastaveniach |
+| TFT displej + ovládanie enkodérom a tlačidlami | ✅ |
+| LED pásik s farbou podľa teploty | ❌ len v prvej verzii firmvéru (OLED) |
+| Rozšírenia (LDR, PIR, BMP280) | plán do budúcna |
+
+## 🎤 Návrh scenára (10–12 min)
+1. Problém a cieľ (1 min)
+2. Ukážka zariadenia naživo: K1 senzory → K2 predpoveď → K3 zmena mesta enkodérom (3 min)
+3. Hardvér a zapojenie (2 min)
+4. Softvér: stavový diagram, prerušenie enkodéra (2 min)
+5. Čo nefunguje, prečo a ako to opravíme (1 min)
+6. Lessons learned a ďalšie kroky (1 min)
+7. Q&A
 
 ## Navigácia
 - [↩️ Späť](../index.md)

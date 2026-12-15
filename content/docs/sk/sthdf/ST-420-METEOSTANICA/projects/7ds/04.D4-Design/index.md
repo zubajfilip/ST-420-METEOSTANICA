@@ -141,5 +141,8 @@ fm_reserved2: ""
 - [Architecture Diagram](../../sdlc/03-Design/architecture-diagram.md)
 - [Data Model](../../sdlc/03-Design/data-model.md)
 - [UI Mockups](../../sdlc/03-Design/ui-mockups.md)
+- [Hardvér zariadenia](../../sdlc/03-Design/hardware.md) – fotky prototypu, súčiastky, pinout
+- [Schéma zapojenia](../../sdlc/03-Design/wiring-diagram.md)
+- [Softvérové diagramy](../../sdlc/03-Design/software-diagrams.md)
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

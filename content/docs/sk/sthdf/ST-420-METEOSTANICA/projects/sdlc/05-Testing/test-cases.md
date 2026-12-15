@@ -138,7 +138,7 @@ fm_reserved2: ""
 
 | ID | Názov | Kroky | Očakávaný výsledok |
 |----|-------|-------|--------------------|
-| TC-01 | Štart | zapnúť ESP32 | Serial: `Weather station ready.`, zobrazí sa stránka SENSORS |
+| TC-01 | Štart | zapnúť ESP32 | Serial: `Ready. Initial CLK=… DT=…`, zobrazí sa stránka SENSORS |
 | TC-02 | Stránka senzorov | stlačiť BTN 1 | 2 karty OUTSIDE / INSIDE s teplotou a vlhkosťou |
 | TC-03 | Reálne DHT22 | zohriať senzor v ruke | teplota na karte stúpne |
 | TC-04 | Predpoveď | stlačiť BTN 2 (Wi-Fi dostupná) | 3 periódy predpovede pre zvolené mesto |

@@ -154,4 +154,8 @@ Stav k 2026-11-16 (podľa vývoja firmvéru; formálne testovanie ešte prebehne
 > testoval Marek Vatrt, dokumentáciu výsledkov spracoval Filip Zubaj. Formálne
 > pretestovanie celej sady je naplánované po oprave DHT22 (CR-01).
 
+> **Aktualizácia 2026-12-15:** prototyp je zostavený v krabičke (displej vo veku, tlačidlá
+> a enkodér na boku). Výsledky vyššie platia aj pre zostavené zariadenie; DHT22 stále
+> zobrazujú simulované hodnoty. Fotky: [🔩 Hardvér](../03-Design/hardware.md).
+
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)
