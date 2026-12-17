@@ -140,7 +140,7 @@ Podľa histórie repozitára [MarekVatrt/SMVIT](https://github.com/MarekVatrt/SM
 
 | Dátum | Verzia | Popis |
 |-------|--------|-------|
-| 2026-11-02 | v0.1 | Initial commit, README s popisom projektu, `ESP32_Weather_Station.ino` (OLED, DHT22, LED, Open-Meteo) |
+| 2026-11-02 | v0.1 | Initial commit, README s popisom projektu, `ESP32_Weather_Station.ino` (OLED, DHT22, Open-Meteo) |
 | 2026-11-15 | v0.2 | `kodik.ino` – TFT ILI9341, OpenWeather API |
 | 2026-11-16 | v0.3 | `temp_kodik.ino` – TFT_eSPI, enkodér na ISR, nastavenia; DHT22 zatiaľ nefungujú |
 | 2026-11-16 | – | Migrácia do STHDF/KNIFE repozitára, odstránené prihlasovacie údaje z kódu |

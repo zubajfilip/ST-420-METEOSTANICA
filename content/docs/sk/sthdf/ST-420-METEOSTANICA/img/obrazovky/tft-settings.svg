@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="480" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'Courier New', monospace">
+            <rect width="320" height="240" fill="#FFFFFF" stroke="#94a3b8" stroke-width="2"/>
+            
+            <rect x="0" y="0" width="320" height="30" fill="#FF8480"/>
+            <text x="8" y="21" fill="#000000" font-size="16" font-weight="bold">SETTINGS</text>
+
+            
+            <rect x="10" y="44" width="300" height="56" rx="6" fill="#FFFF7F" stroke="#0000FF" stroke-width="1.5"/>
+            <text x="22" y="60" fill="#0000FF" font-size="8" font-weight="bold">&gt; Okresne mesto</text>
+            <text x="34" y="86" fill="#000000" font-size="16" font-weight="bold">Bratislava</text>
+
+            
+            <rect x="10" y="110" width="300" height="56" rx="6" fill="#E7E3E7" stroke="#969696" stroke-width="1"/>
+            <text x="22" y="126" fill="#3F3F3F" font-size="8">  Screensaver</text>
+            <text x="34" y="152" fill="#000000" font-size="16" font-weight="bold">20 sec</text>
+
+            
+            <text x="12" y="193" fill="#FF0000" font-size="8" font-weight="bold">Rotate encoder to move, press BTN 4 to edit</text>
+
+            
+            <rect x="0" y="222" width="320" height="18" fill="#FFFFFF"/>
+            <text x="8" y="234" fill="#3F3F3F" font-size="8">1:SENS 2:WEATH 3:SETT 4:SEL</text>
+            <text x="238" y="234" fill="#0000FF" font-size="8" font-weight="bold">CLK:1 DT:1</text>
+          </svg>

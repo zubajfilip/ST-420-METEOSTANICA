@@ -138,7 +138,7 @@ fm_reserved2: ""
 
 ## Prečo tento projekt
 - **Chceme sa naučiť fyzickú informatiku** – nie iba písať kód, ale vidieť, ako ovláda
-  reálne zariadenie: senzory, displej, tlačidlá, LED pásik.
+  reálne zariadenie: senzory, displej, tlačidlá, enkodér.
 - **Zaujímavý predmet, každodenné použitie** – meteostanica nám ráno povie, ako sa obliecť,
   a pritom pokrýva všetko podstatné z IoT (senzory, Wi-Fi, API, UI).
 - **Silné stránky tímu sa dopĺňajú** – Marek prináša hardvérové skúsenosti z bakalárskej

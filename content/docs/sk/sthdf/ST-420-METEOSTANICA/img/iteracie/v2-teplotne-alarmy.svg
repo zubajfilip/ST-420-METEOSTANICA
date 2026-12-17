@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="440" height="370" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 220 185" style="background:#0f172a" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="185" rx="10" fill="#0f172a"/>
+              
+              <rect x="25" y="25" width="170" height="135" rx="10" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+              
+              <rect x="37" y="37" width="114" height="86" rx="5" fill="#450a0a" stroke="#ef4444" stroke-width="2"/>
+              
+              <rect x="37" y="37" width="114" height="18" rx="3" fill="#ef4444"/>
+              <text x="94" y="49" fill="#ffffff" font-size="8.5" font-family="sans-serif" font-weight="bold" text-anchor="middle">⚠ TEMP ALERT!</text>
+              <text x="94" y="76" fill="#fca5a5" font-size="16" font-family="sans-serif" font-weight="bold" text-anchor="middle">34.8 °C</text>
+              <text x="94" y="93" fill="#f8fafc" font-size="8" font-family="sans-serif" text-anchor="middle">LIMIT: MAX 30.0 °C</text>
+              <text x="94" y="110" fill="#fbbf24" font-size="7.5" font-family="sans-serif" text-anchor="middle">[SKLENÍK / SERVER]</text>
+              
+              <circle cx="173" cy="68" r="11" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+              <line x1="173" y1="68" x2="179" y2="62" stroke="#38bdf8" stroke-width="2"/>
+              
+              <rect x="40" y="133" width="22" height="12" rx="3" fill="#475569"/>
+              <rect x="68" y="133" width="22" height="12" rx="3" fill="#475569"/>
+              <rect x="96" y="133" width="22" height="12" rx="3" fill="#475569"/>
+              <rect x="124" y="133" width="22" height="12" rx="3" fill="#ef4444"/>
+            </svg>

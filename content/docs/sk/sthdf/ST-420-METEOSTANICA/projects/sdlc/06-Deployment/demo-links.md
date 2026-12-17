@@ -138,6 +138,6 @@ fm_reserved2: ""
 
 - 📁 Pôvodný repozitár: [github.com/MarekVatrt/SMVIT](https://github.com/MarekVatrt/SMVIT)
 - 🎬 Video ukážka: pripravujeme po zostavení zariadenia (plán: december 2026)
-- 🖼️ Vizualizácia cieľového vzhľadu: [possible_vyzor.jpg](../../../img/possible_vyzor.jpg)
+- 🖼️ Fotky prototypu: [zhora](../../../img/zariadenie-vrch.jpg) · [z boku](../../../img/zariadenie-bok.jpg)
 
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

@@ -139,7 +139,7 @@ fm_reserved2: ""
 | Fáza | Obdobie | Obsah |
 |------|---------|-------|
 | **v0.x – Prototyp** | november 2026 | displej, ovládanie, API, nastavenia ✅ |
-| **v1.0 – MVP** | december 2026 | funkčné DHT22, LED pásik, krabička, pitch |
+| **v1.0 – MVP** | december 2026 | funkčné DHT22, krabička, pitch |
 | **v1.1 – Odovzdanie** | január 2027 | finálna prezentácia, kompletná dokumentácia |
 | **v2.x – Upgrady** | po predmete | LDR, PIR, BMP280, senzor vetra, Home Assistant |
 

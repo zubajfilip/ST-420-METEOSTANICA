@@ -138,8 +138,8 @@ fm_reserved2: ""
 
 | Metrika | Cieľ | Aktuálne |
 |---------|------|----------|
-| Splnené funkčné požiadavky (FR-01 – FR-06) | 6 / 6 | 4 / 6 |
-| Úspešné test cases (TC-01 – TC-09) | 9 / 9 | 6 / 9 |
+| Splnené funkčné požiadavky (FR-01 – FR-05) | 5 / 5 | 4 / 5 |
+| Úspešné test cases (TC-01 – TC-08) | 8 / 8 | 6 / 8 |
 | Presnosť enkodéra | 1 klik = 1 krok | ✅ |
 | Čas od stlačenia BTN 2 po zobrazenie predpovede | < 5 s pri pripojenej Wi-Fi | ✅ |
 | Cena komponentov | < 40 € | ~31 € (odhad) |

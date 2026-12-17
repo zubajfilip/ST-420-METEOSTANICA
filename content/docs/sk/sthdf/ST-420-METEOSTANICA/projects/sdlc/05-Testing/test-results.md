@@ -148,7 +148,6 @@ Stav k 2026-11-16 (podľa vývoja firmvéru; formálne testovanie ešte prebehne
 | TC-06 | ✅ | |
 | TC-07 | ✅ | po prechode na ISR s debounce |
 | TC-08 | ✅ | |
-| TC-09 | ⏳ | LED pásik nie je v TFT verzii zapojený |
 
 > Testy prebiehali priebežne počas vývoja (november 2026) na prototype na breadboarde – hardvér
 > testoval Marek Vatrt, dokumentáciu výsledkov spracoval Filip Zubaj. Formálne

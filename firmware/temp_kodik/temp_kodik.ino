@@ -20,9 +20,9 @@
 #include <time.h>
 
 // -------------------- USER SETTINGS --------------------
-const char* WIFI_SSID           = "ye";
-const char* WIFI_PASSWORD       = "heheabwoi";
-const char* OPENWEATHER_API_KEY = "d71c79ca219dceeb03dc1933225b8ee5";
+const char* WIFI_SSID           = "YOUR_WIFI_SSID";
+const char* WIFI_PASSWORD       = "YOUR_WIFI_PASSWORD";
+const char* OPENWEATHER_API_KEY = "YOUR_OPENWEATHER_API_KEY";
 
 // -------------------- PIN CONFIGURATION ----------------
 #define BUTTON_1_PIN 0

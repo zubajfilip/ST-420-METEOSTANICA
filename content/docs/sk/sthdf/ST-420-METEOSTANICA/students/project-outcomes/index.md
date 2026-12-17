@@ -143,17 +143,16 @@ fm_reserved2: ""
 |------|------|----------|
 | TFT displej 240×320 (landscape UI) | ✅ funguje | stránky Sensors / Weather / Settings + screensaver |
 | Otočný enkodér + 4 tlačidlá | ✅ funguje | ISR s debounce, 1 krok na detent |
-| Predpoveď z OpenWeather API | ✅ funguje | 3 najbližšie 3-hodinové periódy, 12 okresných miest |
+| Predpoveď z OpenWeather API | ✅ funguje | 3 najbližšie 3-hodinové periódy, 71 okresných miest |
 | Nastavenia (mesto, screensaver) | ✅ funguje | výber cez enkodér, potvrdenie BTN 4 |
 | 2× DHT22 (dnu / vonku) | ⚠️ nefunguje | v `temp_kodik` sú hodnoty zatiaľ **simulované** |
-| LED pásik WS2812B | 🚧 rozpracované | logika je v staršej verzii `ESP32_Weather_Station.ino` (OLED) |
 | Zostavenie do krabičky | ✅ hotové | displej vo veku, tlačidlá a enkodér na boku, napájanie cez USB |
 
 ## 🧩 Vývoj firmvéru (verzie)
 Všetky verzie sú v priečinku `firmware/` v koreni repozitára:
 
 1. `firmware/ESP32_Weather_Station.ino` – prvá verzia: OLED SSD1306 128×64, 2× DHT22,
-   LED pásik, Open-Meteo API (bez kľúča), °C/°F.
+   Open-Meteo API (bez kľúča), °C/°F.
 2. `firmware/kodik/kodik.ino` – prechod na 2.8" TFT ILI9341 (Adafruit knižnica), 2× DHT22, OpenWeather API.
 3. `firmware/temp_kodik/temp_kodik.ino` – **aktuálna verzia**: TFT_eSPI, enkodér na prerušeniach,
    nastavenia a screensaver; DHT22 simulované.
@@ -170,10 +169,6 @@ Všetky verzie sú v priečinku `firmware/` v koreni repozitára:
 
 ## 🏆 Finálny produkt
 - Pôvodný repozitár s kódom: [github.com/MarekVatrt/SMVIT](https://github.com/MarekVatrt/SMVIT); kópia firmvéru je v `firmware/` tohto repozitára
-- Vizualizácia cieľového vzhľadu:
-
-![Možný vzhľad](../../img/possible_vyzor.jpg)
-
 - **Reálny prototyp (december 2026):**
 
 | Zhora | Z boku |
@@ -187,7 +182,7 @@ Všetky verzie sú v priečinku `firmware/` v koreni repozitára:
 
 ## 🧭 Porovnanie s Project Summary
 - **Hotové:** displej, ovládanie, API predpoveď, nastavenia.
-- **Chýba:** reálne čítanie DHT22 (konflikt pinov s enkodérom na GPIO 25/26), LED pásik v TFT verzii.
+- **Chýba:** reálne čítanie DHT22 (konflikt pinov s enkodérom na GPIO 25/26).
 
 ---
 

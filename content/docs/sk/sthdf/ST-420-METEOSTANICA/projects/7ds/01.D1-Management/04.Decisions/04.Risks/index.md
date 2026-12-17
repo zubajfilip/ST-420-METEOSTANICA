@@ -140,8 +140,7 @@ fm_reserved2: ""
 |--------|-----------------|-------|-----------|
 | Konflikt pinov / boot-strapping piny | vysoká | vysoký | mapa pinov, CR-01 |
 | Únik Wi-Fi hesla / API kľúča v repozitári | stredná | stredný | placeholdery, nový API kľúč |
-| Nestabilné napájanie LED pásika | stredná | stredný | samostatný 5V zdroj, spoločná zem |
 | Výpadok / limit API | nízka | nízky | chybová hláška, záložné Open-Meteo |
-| Nedostatok času pred termínom | stredná | vysoký | priorita: DHT22 → LED → krabička |
+| Nedostatok času pred termínom | stredná | vysoký | priorita: DHT22 → krabička → dokumentácia |
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

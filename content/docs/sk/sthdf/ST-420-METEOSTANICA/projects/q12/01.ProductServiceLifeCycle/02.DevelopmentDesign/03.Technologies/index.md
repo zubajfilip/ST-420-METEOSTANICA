@@ -136,7 +136,7 @@ fm_reserved2: ""
 
 # 03. Technologies
 
-- ESP32, DHT22, TFT ILI9341, WS2812B, rotary encoder
+- ESP32, DHT22, TFT ILI9341, rotary encoder
 - C++ (Arduino), TFT_eSPI, ArduinoJson
 - OpenWeather API (HTTPS, JSON)
 

@@ -138,7 +138,7 @@ fm_reserved2: ""
 
 | ID | Oblasť | Požiadavka |
 |----|--------|------------|
-| NFR-01 | Cena | lacné, bežne dostupné komponenty (ESP32, DHT22, TFT, WS2812B) |
+| NFR-01 | Cena | lacné, bežne dostupné komponenty (ESP32, DHT22, TFT, enkodér) |
 | NFR-02 | Odozva UI | reakcia na tlačidlo / enkodér bez viditeľného oneskorenia (debounce 35 ms) |
 | NFR-03 | Spoľahlivosť ovládania | 1 klik enkodéra = 1 krok v menu |
 | NFR-04 | Sieť | timeout pripojenia na Wi-Fi a HTTP požiadavky 15 s, pri chybe zrozumiteľná hláška na displeji |

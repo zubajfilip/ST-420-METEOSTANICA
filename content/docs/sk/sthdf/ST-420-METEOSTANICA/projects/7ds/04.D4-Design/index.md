@@ -136,7 +136,7 @@ fm_reserved2: ""
 
 # D4 – Design
 
-![Bloková schéma](../../../img/diagram.jpg)
+![Bloková schéma](../../../img/diagramy/blokova-schema.png)
 
 - [Architecture Diagram](../../sdlc/03-Design/architecture-diagram.md)
 - [Data Model](../../sdlc/03-Design/data-model.md)

@@ -175,18 +175,28 @@ Na fotkách je vidieť:
 
 | # | Súčiastka | Typ / parametre | Ks | Pripojenie | Stav |
 |---|-----------|-----------------|----|------------|------|
-| 1 | Mikrokontrolér | ESP32 DevKit (ESP32-WROOM-32), Wi-Fi 2.4 GHz, 3.3 V logika | 1 | – | ✅ osadené |
+| 1 | Mikrokontrolér | ESP32 DevKit (ESP32-WROOM-32), 38-pin, **USB-C**, Wi-Fi 2.4 GHz, 3.3 V logika | 1 | – | ✅ osadené |
 | 2 | Displej | 2.8" TFT 240×320, ILI9341, SPI | 1 | SPI (GPIO 18/23 + 2/4/15) | ✅ osadené |
 | 3 | Tlačidlá | modul 4× mikrospínač K1–K4, spoločná GND | 1 | GPIO 0/16/17/5 | ✅ osadené |
 | 4 | Rotary enkodér | inkrementálny s tlačidlom (KY-040 / EC11) | 1 | GPIO 25/26/33 | ✅ osadené |
 | 5 | Krabička | plastová dóza s vekom | 1 | – | ✅ |
 | 6 | Káble | dupont / prepojovacie vodiče, izolačná páska, skrutky M3 | – | – | ✅ |
-| 7 | Napájanie | USB kábel + 5 V adaptér alebo PC | 1 | micro-USB / USB-C na doske | ✅ |
+| 7 | Napájanie | USB-C kábel + 5 V adaptér alebo PC | 1 | USB-C na doske ESP32 | ✅ |
 | 8 | Senzor teploty a vlhkosti | DHT22 (AM2302), 1× dnu, 1× vonku | 2 | jednovodičová zbernica | ⚠️ súčasť zariadenia, ale zatiaľ nefungujú (firmware zobrazuje simulované hodnoty) |
-| 9 | LED pásik | WS2812B, 5 V | 1 | 1 dátový pin | ➖ nie je súčasťou aktuálneho prototypu (len v prvej verzii firmvéru) |
 
-> ✏️ **Doplniť:** presný typ ESP32 dosky (výrobca, micro-USB vs. USB-C), presný typ
-> enkodéra a ceny súčiastok.
+### Orientačné ceny
+
+| Súčiastka | Odhad ceny |
+|-----------|-----------:|
+| ESP32 DevKit (USB-C) | ~6 € |
+| 2.8" SPI TFT ILI9341 | ~8 € |
+| 4-tlačidlový modul | ~1 € |
+| Rotary enkodér | ~1 € |
+| 2× DHT22 | ~6 € |
+| Krabička, káble, skrutky | ~4 € |
+| **Spolu** | **~26 €** |
+
+Ceny sú orientačné podľa bežných e-shopov (AliExpress / SK predajcovia).
 
 ## 📌 Priradenie pinov (pinout)
 
@@ -213,22 +223,21 @@ Na fotkách je vidieť:
 | Enkodér | GND | GND | – |
 
 Piny displeja v `temp_kodik.ino` nie sú v kóde – knižnica TFT_eSPI ich berie zo súboru
-`User_Setup.h`. Tabuľka vychádza z predchádzajúcej verzie `kodik.ino`
-(`TFT_CS 2`, `TFT_RST 4`, `TFT_DC 15`, `TFT_MOSI 23`, `TFT_SCLK 18`).
+`User_Setup.h`. Nastavenie je **overené na zariadení**: `TFT_CS 2`, `TFT_RST 4`,
+`TFT_DC 15`, `TFT_MOSI 23`, `TFT_SCLK 18`, napájanie displeja (VCC aj LED) je na **3V3**.
 
-> ✏️ **Overiť:** či `User_Setup.h` na počítači, z ktorého sa nahráva firmware,
-> naozaj používa tieto piny, a či je VCC displeja na 3V3 alebo na 5V (VIN).
 
 Zapojenie je nakreslené na stránke [🔌 Schéma zapojenia](./wiring-diagram.md).
 
 ## ⚡ Napájanie
 
 - Celé zariadenie je napájané z **USB (5 V)** cez dosku ESP32.
-- Stabilizátor na doske ESP32 vyrába **3,3 V** pre displej a enkodér.
+- Stabilizátor na doske ESP32 vyrába **3,3 V**. Z pinu 3V3 ide jeden vodič na napájaciu
+  lištu breadboardu a z nej sa napája enkodér (`+`) aj displej (`VCC` a podsvietenie `LED`).
+- Každá skupina periférií má vlastný GND pin ESP32: GND_1 enkodér, GND_2 tlačidlá,
+  GND_3 displej. Všetky tri GND piny sú teda obsadené – ďalšie súčiastky berú zem z breadboardu.
 - Odhad spotreby: ESP32 s Wi-Fi ~80–240 mA v špičke, TFT s podsvietením ~50–80 mA.
   Bežný 5 V / 1 A USB adaptér stačí.
-- Pri pridaní LED pásika WS2812B treba **samostatný 5 V zdroj** (60 mA na LED pri
-  plnej bielej) a spoločnú GND s ESP32.
 
 ## ⚠️ Známe obmedzenia hardvéru
 
@@ -237,16 +246,16 @@ Zapojenie je nakreslené na stránke [🔌 Schéma zapojenia](./wiring-diagram.m
 - **GPIO 2, 5 a 15** sú tiež strapping piny. Aktuálne zapojenie funguje, ale pri
   ďalších úpravách na ne nepripájať nič, čo ich pri štarte drží v opačnej úrovni.
 - **DHT22 nefungujú** v aktuálnej verzii: v `kodik.ino` boli na GPIO 25/26, ktoré
-  teraz používa enkodér. Návrh voľných pinov pre DHT22: **GPIO 27 a GPIO 32**
-  (alebo 13/14), s pull-up rezistorom 10 kΩ na dátovom vodiči.
+  teraz používa enkodér. Pre DHT22 sú rezervované voľné piny **GPIO 21 (vonku) a GPIO 22 (dnu)**,
+  napájanie 3,3 V a GND z breadboardu, pull-up rezistor 10 kΩ na dátovom vodiči.
 - Krabička nie je vodotesná – senzor „vonku“ musí byť na kábli mimo krabičky.
 
 ## 🔭 Rozšírenia (plán)
 
 | Rozšírenie | Účel | Odhad ceny |
 |------------|------|------------|
-| 2× DHT22 | reálne meranie dnu / vonku | ~2× 4 € |
-| LED pásik WS2812B | farebná vizualizácia teploty | ~3 € |
+| 2× DHT22 | reálne meranie dnu / vonku (GPIO 21 / 22) | ~2× 4 € |
+| 3D tlačený kryt (PETG) | kompaktné stolové puzdro namiesto dózy | ~3 € materiál |
 | LDR fotorezistor | stlmenie displeja v tme | ~0,50 € |
 | PIR senzor | zapnúť displej len pri pohybe | ~1,50 € |
 | BMP280 | tlak vzduchu, lokálna predpoveď | ~2 € |

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="480" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'Courier New', monospace">
+            <rect width="320" height="240" fill="#FFFFFF" stroke="#94a3b8" stroke-width="2"/>
+            
+            <rect x="0" y="0" width="320" height="30" fill="#FF8480"/>
+            <text x="8" y="21" fill="#000000" font-size="16" font-weight="bold">WEATHER ERROR</text>
+
+            
+            <text x="12" y="90" fill="#000000" font-size="15" font-weight="bold">WiFi connection failed</text>
+            <text x="12" y="120" fill="#000000" font-size="15">Press BTN 1 for sensors</text>
+
+            
+            <rect x="0" y="222" width="320" height="18" fill="#FFFFFF"/>
+            <text x="8" y="234" fill="#3F3F3F" font-size="8">1:SENSORS   2:RETRY   3:SETTINGS</text>
+          </svg>

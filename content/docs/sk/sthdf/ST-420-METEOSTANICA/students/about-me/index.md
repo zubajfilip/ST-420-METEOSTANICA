@@ -138,7 +138,7 @@ fm_reserved2: ""
 
 ## 👤 Filip Zubaj
 - **GitHub:** [zubajfilip](https://github.com/zubajfilip)
-- **ST ID:** ST_XXX · **Tím:** PRJ 420
+- **ST ID:** ST_420 · **Tím:** PRJ 420
 - **Rola v tíme:** návrh systému, diagramy a dokumentácia
 
 ### 🎯 Profesijné záujmy
@@ -162,7 +162,7 @@ fm_reserved2: ""
 
 ## 👤 Marek Vatrt
 - **GitHub:** [MarekVatrt](https://github.com/MarekVatrt)
-- **ST ID:** ST_XXX · **Tím:** PRJ 420
+- **ST ID:** ST_420 · **Tím:** PRJ 420
 - **Rola v tíme:** hardvér a firmware
 
 ### 🎯 Profesijné záujmy

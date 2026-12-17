@@ -139,7 +139,7 @@ fm_reserved2: ""
 ## Ciele
 1. Funkčný prototyp smart meteostanice na ESP32 do januára.
 2. Meranie teploty a vlhkosti na 2 miestach + online predpoveď.
-3. Intuitívne ovládanie enkodérom a tlačidlami, vizualizácia na LED pásiku.
+3. Intuitívne ovládanie enkodérom a tlačidlami, prehľadné zobrazenie na farebnom displeji.
 4. Kompletná dokumentácia (SDLC, 7Ds, KNIFE príspevok).
 
 ## Očakávania

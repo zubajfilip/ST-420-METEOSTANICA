@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="480" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'Courier New', monospace">
+            <rect width="320" height="240" fill="#FFFFFF" stroke="#94a3b8" stroke-width="2"/>
+            
+            <rect x="0" y="0" width="320" height="30" fill="#FF8480"/>
+            <text x="8" y="21" fill="#000000" font-size="15" font-weight="bold">OKRESNE MESTO (5/71)</text>
+
+            
+            <rect x="10" y="38" width="300" height="38" rx="5" fill="#EFEBEF" stroke="#969696" stroke-width="1"/>
+            <text x="20" y="62" fill="#000000" font-size="15">  Banska Stiavnica</text>
+
+            
+            <rect x="10" y="82" width="300" height="38" rx="5" fill="#EFEBEF" stroke="#969696" stroke-width="1"/>
+            <text x="20" y="106" fill="#000000" font-size="15">  Bardejov</text>
+
+            
+            <rect x="10" y="126" width="300" height="38" rx="5" fill="#FFFF7F" stroke="#0000FF" stroke-width="1.5"/>
+            <text x="20" y="150" fill="#0000FF" font-size="15" font-weight="bold">&gt; Bratislava</text>
+            <text x="255" y="147" fill="#FF00FF" font-size="8" font-weight="bold">[ACTIVE]</text>
+
+            
+            <rect x="10" y="170" width="300" height="38" rx="5" fill="#EFEBEF" stroke="#969696" stroke-width="1"/>
+            <text x="20" y="194" fill="#000000" font-size="15">  Brezno</text>
+
+            
+            <rect x="0" y="222" width="320" height="18" fill="#FFFFFF"/>
+            <text x="8" y="234" fill="#3F3F3F" font-size="8">ROTATE: SCROLL  BTN 4: CONFIRM</text>
+            <text x="238" y="234" fill="#0000FF" font-size="8" font-weight="bold">CLK:1 DT:1</text>
+          </svg>

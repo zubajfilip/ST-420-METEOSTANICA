@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="480" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'Courier New', monospace">
+            <rect width="320" height="240" fill="#FFFFFF" stroke="#94a3b8" stroke-width="2"/>
+            
+            <rect x="0" y="0" width="320" height="30" fill="#FF8480"/>
+            <text x="8" y="21" fill="#000000" font-size="16" font-weight="bold" letter-spacing="0.5">WEATHER STATION</text>
+
+            
+            <rect x="8" y="43" width="148" height="163" rx="8" fill="#FF9BFF" stroke="#000000" stroke-width="1"/>
+            <text x="18" y="65" fill="#000000" font-size="16" font-weight="bold">OUTSIDE</text>
+            <line x1="17" y1="79" x2="147" y2="79" stroke="#3F3F3F" stroke-width="1"/>
+            <text x="18" y="99" fill="#0000FF" font-size="8" font-weight="bold">TEMPERATURE</text>
+            <text x="18" y="128" fill="#000000" font-size="24" font-weight="bold">8.4<tspan font-size="16">C</tspan></text>
+            <text x="18" y="162" fill="#0000FF" font-size="8" font-weight="bold">HUMIDITY</text>
+            <text x="18" y="190" fill="#000000" font-size="24" font-weight="bold">72<tspan font-size="16">%</tspan></text>
+
+            
+            <rect x="164" y="43" width="148" height="163" rx="8" fill="#FFFF7F" stroke="#000000" stroke-width="1"/>
+            <text x="174" y="65" fill="#000000" font-size="16" font-weight="bold">INSIDE</text>
+            <line x1="173" y1="79" x2="303" y2="79" stroke="#3F3F3F" stroke-width="1"/>
+            <text x="174" y="99" fill="#0000FF" font-size="8" font-weight="bold">TEMPERATURE</text>
+            <text x="174" y="128" fill="#000000" font-size="24" font-weight="bold">21.6<tspan font-size="16">C</tspan></text>
+            <text x="174" y="162" fill="#0000FF" font-size="8" font-weight="bold">HUMIDITY</text>
+            <text x="174" y="190" fill="#000000" font-size="24" font-weight="bold">43<tspan font-size="16">%</tspan></text>
+
+            
+            <rect x="0" y="222" width="320" height="18" fill="#FFFFFF"/>
+            <text x="8" y="234" fill="#3F3F3F" font-size="8">1:SENSORS   2:WEATHER   3:SETTINGS</text>
+          </svg>

@@ -139,13 +139,11 @@ fm_reserved2: ""
 
 ## 🔖 Identifikácia
 ## 1️⃣ Názov projektu
-- **Názov projektu:** ESP32 Smart Meteostanica (`PRJ_420_SmartMeteostanica_ST_XXX_ST_XXX`)
+- **Názov projektu:** ESP32 Smart Meteostanica (`PRJ_420_SmartMeteostanica_ST_420`)
 - **Stručný popis:** Tímová smart meteostanica na platforme ESP32. Meria teplotu
   a vlhkosť na dvoch miestach (dnu/vonku) pomocou dvoch DHT22 senzorov, sťahuje
-  predpoveď počasia z internetu cez API a teplotu vizualizuje na farebnom TFT
-  displeji a LED pásiku. Ovláda sa otočným enkodérom a štyrmi tlačidlami.
-
-![Možný vzhľad meteostanice](../../img/possible_vyzor.jpg)
+  predpoveď počasia z internetu cez API a všetko zobrazuje na farebnom TFT
+  displeji. Ovláda sa otočným enkodérom a štyrmi tlačidlami.
 
 Reálny prototyp:
 
@@ -155,14 +153,14 @@ Reálny prototyp:
 
 | ST ID | Meno / GitHub | Rola v tíme | Kompetencie |
 |-------|---------------|-------------|-------------|
-| ST_XXX | Filip Zubaj ([zubajfilip](https://github.com/zubajfilip)) | Návrh a dokumentácia | diagramy (bloková schéma, dátový model), SDLC a 7Ds dokumentácia, KNIFE |
-| ST_XXX | Marek Vatrt ([MarekVatrt](https://github.com/MarekVatrt)) | Hardvér a firmware | zapojenie ESP32, senzorov a displeja, programovanie firmvéru – skúsenosti z bakalárskej práce |
+| ST_420 | Filip Zubaj ([zubajfilip](https://github.com/zubajfilip)) | Návrh a dokumentácia | diagramy (bloková schéma, dátový model), SDLC a 7Ds dokumentácia, KNIFE |
+| ST_420 | Marek Vatrt ([MarekVatrt](https://github.com/MarekVatrt)) | Hardvér a firmware | zapojenie ESP32, senzorov a displeja, programovanie firmvéru – skúsenosti z bakalárskej práce |
 
 **Tímový projekt:** PRJ 420
 
 ## 3️⃣ Motivácia tímu
 - **Fyzická informatika:** chceme si vyskúšať, ako sa softvér stretáva s reálnym svetom –
-  senzory, displej, tlačidlá, LED. Nie len kód na obrazovke, ale zariadenie, ktoré niečo
+  senzory, displej, tlačidlá, enkodér. Nie len kód na obrazovke, ale zariadenie, ktoré niečo
   meria a dá sa chytiť do ruky.
 - **Zaujímavý a praktický predmet:** meteostanica je téma, ktorú každý pozná a používa každý
   deň, a zároveň v nej je všetko podstatné z IoT – senzory, Wi-Fi, API, používateľské rozhranie.
@@ -181,16 +179,13 @@ Reálny prototyp:
 - **Úspech spoznáme podľa toho, že:**
   - oba DHT22 senzory vracajú reálne hodnoty,
   - po stlačení API tlačidla sa zobrazí predpoveď pre zvolené mesto,
-  - LED pásik farbou a počtom diód zodpovedá teplote,
   - celé menu sa dá ovládať enkodérom a tlačidlami.
 
 ## 5️⃣ Popis riešenia
 - **Dvojité meranie:** jeden DHT22 dnu, druhý vonku z okna (môže byť aj inde – napr. v teráriu).
 - **Otočný enkodér:** scrollovanie v nastaveniach, prepínanie funkcií.
 - **API tlačidlo:** manuálne stiahnutie najnovšej predpovede pre zvolené mesto
-  (OpenWeather). Zoznam 12 okresných miest SR, výber v nastaveniach.
-- **Teplota na LED pásiku (WS2812B):** modrá = zima, červená = teplo; prepínateľné
-  medzi teplotou dnu / vonku / z API.
+  (OpenWeather). Zoznam 71 okresných miest SR, výber v nastaveniach.
 - **Displej:** 2.8" 240×320 SPI TFT (ILI9341) na šírku, so screensaverom.
 
 Bloková schéma: [Architecture Diagram](../../projects/sdlc/03-Design/architecture-diagram.md)
@@ -200,7 +195,7 @@ Bloková schéma: [Architecture Diagram](../../projects/sdlc/03-Design/architect
 - Predpokladaný stav v čase prezentácie: **funkčný prototyp**
 - Hlavné míľniky:
   - [x] Príprava (výber HW, bloková schéma)
-  - [ ] Implementácia (displej, enkodér a API hotové; DHT22 a LED pásik rozpracované)
+  - [ ] Implementácia (displej, enkodér a API hotové; DHT22 rozpracované)
   - [ ] Testovanie
   - [ ] Prezentácia
 
@@ -211,9 +206,21 @@ Bloková schéma: [Architecture Diagram](../../projects/sdlc/03-Design/architect
   - [ ] dokumentáciu
 
 ## 7️⃣ Zákazník a hodnoty
+- **Domácnosti a byty** – kompaktné stolové riešenie bez montáže.
+- **Rodiny a seniori** – jednoduché ovládanie tlačidlami, bez mobilnej aplikácie.
+- **Domáce pracovne** – prehľad mikroklímy priamo na stole.
 - **Študenti a začiatočníci s IoT** – ukážka čítania senzorov, HTTP requestov a menu cez enkodér.
 - **DIY nadšenci a makeri** – vlastný smart gadget do izby, neskôr napojiteľný napr. na Home Assistant.
 - **My (a ktokoľvek, kto sa chce ráno rýchlo rozhodnúť, ako sa obliecť)** – rýchly vizuálny check počasia.
+
+**Typické situácie:** ranný odchod z domu (prehľad počasia pri dverách), zdravá klíma v izbe
+(vlhkosť počas vykurovania), plánovanie dňa (trojhodinová predpoveď zrážok), rýchla
+orientácia bez hľadania mobilu.
+
+**Čo používateľ získa:** stačí zapojiť do USB – žiadny účet, cloud ani aplikácia, žiadna
+montáž na strechu, výber zo 71 okresných miest a zariadenie funguje samostatne bez registrácie.
+
+Návrhové alternatívy, ktoré sme zamietli: [🧪 Návrhové iterácie](../../projects/sdlc/03-Design/design-iterations.md).
 
 ## 8️⃣ Očakávané výstupy
 - **Dokumentácia:** tento repozitár (STHDF sekcie + SDLC), README, KNIFE článok.
@@ -227,11 +234,10 @@ Bloková schéma: [Architecture Diagram](../../projects/sdlc/03-Design/architect
 - **Konflikty pinov / boot-strapping piny ESP32** (GPIO0, GPIO12) – DHT22 aktuálne
   nefungujú spolu s enkodérom na rovnakých GPIO.
 - Závislosť na Wi-Fi a dostupnosti/limitoch API.
-- Napájanie dlhšieho LED pásika (WS2812B) – potrebný samostatný 5V zdroj.
 
 ## 9️⃣ Reflexia a ďalšie kroky
 Plány do budúcna (upgrady za pár drobných):
-1. **LDR fotorezistor (~0.50 €)** – automatické stlmenie displeja a LED v tme.
+1. **LDR fotorezistor (~0.50 €)** – automatické stlmenie displeja v tme.
 2. **PIR senzor pohybu (~1.50 €)** – svieti len keď je niekto pred stanicou.
 3. **BMP280 (~2.00 €)** – tlak vzduchu → lokálna predpoveď dažďa aj bez Wi-Fi.
 4. **Senzor rýchlosti vetra** – zvažujeme.

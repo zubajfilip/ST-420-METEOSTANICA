@@ -141,7 +141,7 @@ fm_reserved2: ""
 | **Ľudia** | Marek Vatrt (hardvér, firmware), Filip Zubaj (návrh, diagramy, dokumentácia) |
 | **Čas** | 3–5 hodín týždenne na člena, november 2026 – január 2027 |
 | **Financie** | ~31 € za komponenty (odhad) |
-| **Hardvér** | ESP32, 2× DHT22, TFT 2.8", LED pásik WS2812B, enkodér, 4 tlačidlá |
+| **Hardvér** | ESP32, 2× DHT22, TFT 2.8", enkodér, 4 tlačidlá |
 | **Softvér** | Arduino IDE, knižnice TFT_eSPI a ArduinoJson, GitHub, Docusaurus |
 | **Služby** | OpenWeather API (bezplatný plán) |
 

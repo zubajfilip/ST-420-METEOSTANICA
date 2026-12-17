@@ -138,12 +138,7 @@ fm_reserved2: ""
 
 ## CR-01 – Premapovanie pinov DHT22
 - **Dôvod:** DHT22 (vo verzii `kodik` na GPIO 25/26) kolidujú s enkodérom v aktuálnej verzii.
-- **Návrh:** presunúť DHT22 na voľné, nie boot-strapping GPIO (napr. 27 a 32) a vrátiť čítanie reálnych hodnôt.
+- **Návrh:** presunúť DHT22 na voľné, nie boot-strapping GPIO (GPIO 21 vonku a GPIO 22 dnu, napájanie z breadboardu) a vrátiť čítanie reálnych hodnôt.
 - **Priorita:** vysoká · **Stav:** navrhnuté
-
-## CR-02 – LED pásik v TFT verzii
-- **Dôvod:** vizualizácia teploty LED pásikom je len vo verzii v1 (OLED).
-- **Návrh:** preniesť logiku `drawTemperatureBar` do `temp_kodik.ino`, voľba zdroja dnu / vonku / API.
-- **Priorita:** stredná · **Stav:** navrhnuté
 
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

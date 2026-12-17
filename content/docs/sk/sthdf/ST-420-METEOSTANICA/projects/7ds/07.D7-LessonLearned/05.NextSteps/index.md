@@ -136,10 +136,10 @@ fm_reserved2: ""
 
 # Next Steps
 
-1. Premapovať DHT22 na voľné piny a sprevádzkovať reálne meranie – do 2026-11-30
-2. Preniesť LED pásik do TFT verzie – do 2026-12-14
-3. Pripraviť pitch – do 2026-12-14
-4. Zostaviť zariadenie do krabičky, nafotiť a natočiť video – do 2026-12-20
-5. Finálna prezentácia – január 2027
+1. Zapojiť DHT22 na rezervované piny GPIO 21 / 22 a sprevádzkovať reálne meranie
+2. Pripraviť pitch – do 2026-12-14
+3. Zostaviť zariadenie do krabičky, nafotiť a natočiť video – do 2026-12-20
+4. Finálna prezentácia – január 2027
+5. 3D tlačený kryt z PETG namiesto plastovej dózy
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

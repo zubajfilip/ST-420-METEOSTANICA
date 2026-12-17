@@ -147,6 +147,22 @@ je na stránke [🔩 Hardvér zariadenia](./hardware.md).
 > Nákres je vektorový (`img/schema-zapojenia.svg`), dá sa upravovať v Inkscape alebo
 > v ľubovoľnom textovom editore.
 
+## Mapovanie pinov a rozvod napájania
+
+Prehľadná schéma od Mareka Vatrta: napájanie 3,3 V ide cez lištu breadboardu, každá skupina
+periférií má vlastný GND pin ESP32.
+
+![Schéma zapojenia a mapovanie pinov ESP32](../../../img/diagramy/pinout-esp32.svg)
+
+| Skupina | Napájanie | Zem | Signály |
+|---------|-----------|-----|---------|
+| Rotačný enkodér | `+` z breadboardu 3,3 V | GND_1 | CLK → G25 (ISR), DT → G26, SW → G33 |
+| 4× tlačidlá | – (spínajú proti zemi) | GND_2 | K1 → G0, K2 → G16, K3 → G17, K4 → G5 |
+| TFT displej | VCC a LED z breadboardu 3,3 V | GND_3 | CS → G2, RES → G4, DC → G15, MOSI → G23, SCK → G18 |
+
+> ⚠️ **K1 je na G0** (strapping pin) – pri zapnutí alebo resete ho nedržať stlačené, inak
+> ESP32 naštartuje do režimu nahrávania firmvéru.
+
 ## Zapojenie ako diagram (Mermaid)
 
 ![Zapojenie ESP32 a periférií](../../../img/diagramy/zapojenie-mermaid.png)
@@ -258,31 +274,29 @@ Firmware reaguje na zostupnú hranu CLK a podľa úrovne DT určí smer:
 
 Podrobnosti: [KNIFE – Spoľahlivý rotary encoder na ESP32](../../../students/knowledge-contribution/index.md).
 
-## Plánované doplnenie (DHT22 + LED pásik)
+## Plánované doplnenie (DHT22)
 
-![Plánované zapojenie DHT22 a LED pásika](../../../img/diagramy/zapojenie-planovane.png)
+![Plánované zapojenie DHT22](../../../img/diagramy/zapojenie-planovane.png)
 
 <details>
-<summary>Zdrojový kód diagramu (Mermaid) – Plánované zapojenie DHT22 a LED pásika</summary>
+<summary>Zdrojový kód diagramu (Mermaid) – Plánované zapojenie DHT22</summary>
 
 ```mermaid
 flowchart LR
     ESP["ESP32"]
     D1["DHT22 dnu"]
     D2["DHT22 vonku<br/>(na kábli von z okna)"]
-    LED["LED pásik WS2812B"]
-    PSU["externý zdroj 5 V"]
 
-    ESP -- "GPIO 27 (návrh) + 10 kΩ pull-up" --- D1
-    ESP -- "GPIO 32 (návrh) + 10 kΩ pull-up" --- D2
-    ESP -- "dátový pin (návrh GPIO 13)<br/>cez 330 Ω" --- LED
-    PSU -- "5 V" --- LED
-    PSU -- "spoločná GND" --- ESP
+    ESP -- "GPIO 22 + 10 kΩ pull-up" --- D1
+    ESP -- "GPIO 21 + 10 kΩ pull-up" --- D2
+    BB["breadboard 3,3 V a GND"] -. "napájanie" .-> D1
+    BB -. "napájanie" .-> D2
 ```
 
 </details>
 
-> ✏️ Piny pre DHT22 a LED pásik sú **návrh** – po zapojení ich treba overiť
-> a zapísať do firmvéru aj do tejto stránky.
+> ℹ️ Piny pre DHT22 sú **rezervované** (CR-01): GPIO 21 vonku, GPIO 22 dnu. Sú voľné
+> a nie sú to strapping piny. Napájanie 3,3 V a GND idú z breadboardu, lebo všetky tri
+> GND piny ESP32 sú už obsadené.
 
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

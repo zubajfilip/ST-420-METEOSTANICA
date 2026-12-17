@@ -202,7 +202,7 @@ stateDiagram-v2
 
 </details>
 
-- **Okresné mesto:** 12 miest (Bratislava … Michalovce), použije sa pri sťahovaní predpovede.
+- **Okresné mesto:** 71 okresných miest SR (abecedne, predvolené je prvé – Bánovce nad Bebravou), použije sa pri sťahovaní predpovede.
 - **Screensaver:** 10 s / 20 s / 60 s / Off.
 - Nastavenia sú len v RAM – po reštarte sa vrátia na predvolené hodnoty.
 
@@ -239,7 +239,7 @@ flowchart TD
     J -- áno, SAVER --> J2[drawSensorPage]
     J -- nie --> K
     J1 --> K
-    J2 --> K{SENSORS a uplynulo 2,5 s?}
+    J2 --> K{SENSORS a uplynulo 10 s?}
     K -- áno --> K1[Aktualizuj hodnoty na kartách]
     K -- nie --> L
     K1 --> L{Nečinnosť ≥ timeout?}

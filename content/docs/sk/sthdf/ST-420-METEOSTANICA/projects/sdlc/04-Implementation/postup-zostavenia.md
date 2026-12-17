@@ -132,7 +132,7 @@ fm_reserved1: ""
 fm_reserved2: ""
 ---
 
-<!-- SDLC_INSTANCE_ID: ST-099-Priklad -->
+<!-- SDLC_INSTANCE_ID: ST-420-METEOSTANICA -->
 
 
 # 🛠️ Postup zostavenia a spustenia
@@ -187,7 +187,7 @@ Podrobný zoznam a pinout: [🔩 Hardvér zariadenia](../03-Design/hardware.md).
 Zapoj podľa [🔌 Schémy zapojenia](../03-Design/wiring-diagram.md):
 
 1. **Displej:** VCC → 3V3, GND → GND, CS → GPIO 2, RESET → GPIO 4, DC → GPIO 15,
-   SDI → GPIO 23, SCK → GPIO 18, LED → 3V3.
+   SDI → GPIO 23, SCK → GPIO 18, LED (podsvietenie) → 3V3.
 2. **Tlačidlá:** K1 → GPIO 0, K2 → GPIO 16, K3 → GPIO 17, K4 → GPIO 5, GND → GND.
 3. **Enkodér:** CLK → GPIO 25, DT → GPIO 26, SW → GPIO 33, + → 3V3, GND → GND.
 
@@ -214,8 +214,8 @@ Knižnica TFT_eSPI berie piny zo súboru `User_Setup.h` v priečinku knižnice
 #define TFT_RST   4
 ```
 
-> ✏️ Overiť: hodnoty vyššie zodpovedajú zapojeniu z `kodik.ino`. Ak máte
-> v `User_Setup.h` iné piny, upravte zapojenie alebo túto stránku.
+> ✅ Tieto hodnoty sú overené na našom zariadení. Ak zapojíš displej na iné piny,
+> uprav ich v `User_Setup.h` aj v tabuľke na stránke Hardvér.
 
 ## 5. Wi-Fi a API kľúč
 
@@ -260,9 +260,10 @@ Knižnica TFT_eSPI berie piny zo súboru `User_Setup.h` v priečinku knižnice
 3. Vedľa enkodéra priskrutkuj modul tlačidiel; káble prevleč cez malý otvor
    dovnútra a spoj izoluj páskou.
 4. Na protiľahlú stranu vyreš otvor pre USB kábel.
-5. ESP32 polož na dno krabičky (ideálne na kúsok peny / obojstrannú pásku),
-   aby sa piny nedotýkali kovových častí.
-6. ✏️ Doplniť: fotka vnútra krabičky a postup, ako je upevnená doska ESP32.
+5. Dosku ESP32 prilep na dno krabičky **tavným lepidlom** (lepidlo na spodnú stranu
+   dosky, nie na piny ani na USB-C konektor). Lepidlo zároveň izoluje spodok dosky.
+6. USB-C konektor dosky nasmeruj k otvoru pre kábel, aby sa dal kábel zasunúť zvonku
+   bez otvárania krabičky.
 
 ## 9. Záverečný test
 

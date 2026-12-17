@@ -137,16 +137,11 @@ fm_reserved2: ""
 
 # 🏗️ Architecture Diagram
 
-Pôvodná ručne kreslená bloková schéma:
-
-![ESP32 Smart Meteostanica – bloková schéma](../../../img/diagram.jpg)
-
 ## Popis
 - **ESP32 (mikrokontrolér + Wi-Fi)** je centrom celého systému.
 - **Vstupy:** 2× DHT22 (interiér / exteriér – teplota a vlhkosť), 4× tlačidlo
   (prepínanie stránok, API, nastavenia, potvrdenie), otočný enkodér (navigácia v menu).
-- **Výstupy:** farebný TFT LCD displej (teploty, vlhkosť, predpoveď),
-  LED pásik WS2812B (farebná vizualizácia teploty).
+- **Výstup:** farebný TFT LCD displej (teploty, vlhkosť, predpoveď).
 - **Online dáta:** OpenWeather API cez Wi-Fi (HTTPS, JSON).
 - **Budúci rozvoj (prerušované):** LDR (svetlo), PIR (pohyb), BMP280 (tlak), senzor rýchlosti vetra.
 
@@ -174,8 +169,7 @@ flowchart LR
     end
 
     subgraph OUT["Výstupy"]
-        TFT["TFT 2.8&quot; ILI9341<br/>320×240"]
-        LED["LED pásik WS2812B"]
+        TFT["TFT 2.8″ ILI9341<br/>320×240"]
     end
 
     subgraph NET["Internet"]
@@ -192,7 +186,6 @@ flowchart LR
 
     DHT_IN -.-> ESP
     DHT_OUT -.-> ESP
-    ESP -.-> LED
 
     subgraph FUT["Budúce rozšírenia"]
         LDR["LDR"]
@@ -206,5 +199,52 @@ flowchart LR
 
 Ďalšie diagramy: [🔌 Schéma zapojenia](./wiring-diagram.md) ·
 [🔀 Softvérové diagramy](./software-diagrams.md) · [🔩 Hardvér](./hardware.md)
+
+## Deployment diagram
+Kde beží ktorý softvér a ako spolu zariadenia komunikujú – od počítača vývojára cez ESP32 až po OpenWeather API.
+
+![Deployment diagram](../../../img/diagramy/deployment.png)
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Deployment diagram</summary>
+
+```mermaid
+flowchart LR
+    subgraph PC["💻 Počítač vývojára «device»"]
+        IDE["Arduino IDE 2.x"]
+        SRC["temp_kodik.ino<br/>User_Setup.h"]
+        IDE --- SRC
+    end
+    subgraph ESP["🔲 ESP32 DevKit «device»"]
+        RT["Arduino core for ESP32<br/>(FreeRTOS)"]
+        BIN["firmware<br/>temp_kodik.ino.bin"]
+        RT --- BIN
+    end
+    subgraph PERIF["Periférie v krabičke"]
+        TFT["TFT 2.8″ ILI9341"]
+        KEY["Tlačidlá K1–K4"]
+        ENC["Rotary enkodér"]
+    end
+    ROUTER["📶 Wi-Fi router «device»"]
+    OWM["☁️ api.openweathermap.org<br/>/data/2.5/forecast"]
+    GH["🐙 GitHub<br/>ST-420-METEOSTANICA"]
+
+    PC -- "USB-C serial<br/>nahratie firmvéru, 115200 Bd" --> ESP
+    ESP -- "SPI" --> TFT
+    KEY -- "GPIO 0/16/17/5" --> ESP
+    ENC -- "GPIO 25/26/33" --> ESP
+    ESP <-- "Wi-Fi 2.4 GHz" --> ROUTER
+    ROUTER <-- "HTTPS / internet" --> OWM
+    PC <-- "git over HTTPS" --> GH
+
+    classDef hw fill:#dbeafe,stroke:#3b82f6;
+    classDef sw fill:#dcfce7,stroke:#16a34a;
+    classDef ext fill:#eeeeee,stroke:#888;
+    class TFT,KEY,ENC,ROUTER hw
+    class IDE,SRC,RT,BIN sw
+    class OWM,GH ext
+```
+
+</details>
 
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

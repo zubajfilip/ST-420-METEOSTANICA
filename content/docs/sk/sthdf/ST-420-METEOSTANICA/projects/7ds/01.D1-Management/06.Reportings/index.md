@@ -139,7 +139,6 @@ fm_reserved2: ""
 ## Stav k 2026-11-16
 - ✅ Displej, ovládanie (enkodér + 4 tlačidlá), predpoveď z OpenWeather, nastavenia, screensaver
 - ⚠️ DHT22 – konflikt pinov s enkodérom, oprava naplánovaná do 2026-11-30 (CR-01)
-- 🚧 LED pásik – logika existuje vo verzii v1, prenos do TFT verzie do 2026-12-14 (CR-02)
 - 📄 Dokumentácia – SDLC, 7Ds, Q12 a KNIFE príspevok spracované
 
 Podrobne: [Project Outcomes](../../../../students/project-outcomes/index.md).

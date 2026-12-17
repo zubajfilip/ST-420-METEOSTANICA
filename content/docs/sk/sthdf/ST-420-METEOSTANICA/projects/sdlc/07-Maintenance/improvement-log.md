@@ -144,5 +144,6 @@ fm_reserved2: ""
 | 2026-11 | Enkodér na prerušeniach s debounce – 1 krok na klik |
 | 2026-11 | Pridané nastavenia (12 okresných miest, screensaver) |
 | 2026-11-16 | Odstránené heslá a API kľúč z kódu, migrácia do KNIFE repozitára |
+| 2026-12 | Zoznam rozšírený na všetkých 71 okresných miest, simulované hodnoty sa obnovujú každých 10 s, displej otočený (`setRotation(1)`) |
 
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

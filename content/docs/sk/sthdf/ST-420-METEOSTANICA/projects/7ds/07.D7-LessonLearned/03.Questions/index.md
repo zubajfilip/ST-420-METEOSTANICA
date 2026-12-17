@@ -138,7 +138,6 @@ fm_reserved2: ""
 
 - Ktoré GPIO sú na ESP32 bezpečné pre DHT22 popri displeji a enkodéri?
 - Oplatí sa overovať HTTPS certifikát OpenWeather namiesto `setInsecure()`?
-- Ako napájať LED pásik tak, aby nerušil meranie a displej?
 - Ukladať nastavenia (mesto, screensaver) do flash pamäte?
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

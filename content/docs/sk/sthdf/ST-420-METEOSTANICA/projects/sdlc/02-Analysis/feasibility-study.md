@@ -137,7 +137,7 @@ fm_reserved2: ""
 # 📈 Feasibility Study
 
 ## Technická
-- ESP32 má Wi-Fi aj dostatok GPIO pre displej, 2 senzory, 4 tlačidlá, enkodér a LED pásik. ✅
+- ESP32 má Wi-Fi aj dostatok GPIO pre displej, 2 senzory, 4 tlačidlá a enkodér. ✅
 - Displej, enkodér a API už fungujú v aktuálnom firmvéri. ✅
 - **Problém:** obmedzený počet „bezpečných“ GPIO – boot-strapping piny (GPIO0, 2, 12, 15)
   a konflikt DHT22 s enkodérom na GPIO 25/26. Riešiteľné premapovaním pinov. ⚠️
@@ -150,11 +150,10 @@ fm_reserved2: ""
 | ESP32 DevKit (ESP-WROOM-32) | ~6 € |
 | 2× DHT22 | ~6 € |
 | 2.8" SPI TFT ILI9341 | ~8 € |
-| LED pásik WS2812B (1 m) | ~5 € |
 | Rotary encoder KY-040 | ~1 € |
 | 4× tlačidlo | ~1 € |
 | Breadboard, káble, rezistory | ~4 € |
-| **Spolu** | **~31 €** |
+| **Spolu** | **~26 €** |
 
 _Orientačný odhad podľa bežných cien v e-shopoch; krabička (3D tlač) a napájací zdroj nie sú zahrnuté._
 

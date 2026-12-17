@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="480" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'Courier New', monospace">
+            <rect width="320" height="240" fill="#FFFFFF" stroke="#94a3b8" stroke-width="2"/>
+            
+            <rect x="2" y="2" width="316" height="236" fill="none" stroke="#969696" stroke-width="1"/>
+            <text x="10" y="19" fill="#FF8480" font-size="8" font-weight="bold">ESP32 WEATHER STATION</text>
+
+            
+            <text x="96" y="124" fill="#FF0000" font-size="18" font-weight="bold" letter-spacing="1">WEATHER</text>
+
+            <text x="10" y="229" fill="#3F3F3F" font-size="8">PRESS ANY BUTTON TO WAKE</text>
+          </svg>

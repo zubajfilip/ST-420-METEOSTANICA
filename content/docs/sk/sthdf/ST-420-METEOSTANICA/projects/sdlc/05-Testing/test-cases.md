@@ -146,6 +146,5 @@ fm_reserved2: ""
 | TC-06 | Zmena mesta | BTN 3 → enkodér na „Okresné mesto“ → BTN 4 → vybrať Košice → BTN 4 → BTN 2 | predpoveď pre Košice |
 | TC-07 | Enkodér | otočiť o 1 klik v podmenu | kurzor sa posunie presne o 1 položku |
 | TC-08 | Screensaver | nastaviť 10 s, nechať bez dotyku | po 10 s screensaver, ľubovoľné tlačidlo ho zruší |
-| TC-09 | LED pásik | zmeniť teplotu senzora | zmena farby / počtu LED |
 
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

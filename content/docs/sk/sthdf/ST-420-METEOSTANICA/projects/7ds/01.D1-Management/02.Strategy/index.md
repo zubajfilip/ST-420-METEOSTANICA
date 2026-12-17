@@ -136,8 +136,8 @@ fm_reserved2: ""
 
 # Strategy
 
-- **Iteratívny vývoj:** najprv funkčné jadro (displej, ovládanie, API), potom senzory,
-  LED pásik a nakoniec krabička. Každá iterácia je samostatný funkčný sketch v `firmware/`.
+- **Iteratívny vývoj:** najprv funkčné jadro (displej, ovládanie, API), potom senzory
+  a nakoniec krabička. Každá iterácia je samostatný funkčný sketch v `firmware/`.
 - **Rozdelenie podľa silných stránok:** Marek Vatrt – hardvér a firmware,
   Filip Zubaj – návrh systému, diagramy a dokumentácia.
 - **Dokumentácia priebežne:** každá zmena sa premietne do SDLC a 7Ds, nie až na konci.

@@ -1,7 +1,7 @@
 # ESP32 Smart Meteostanica – ST-420-METEOSTANICA
 
 Tímový projekt pre predmet STHDF: smart meteostanica na ESP32 (2× DHT22, TFT
-displej, LED pásik, rotary encoder, predpoveď počasia cez API). Obsah bol
+displej, rotary encoder, predpoveď počasia cez API). Obsah bol
 premigrovaný z pôvodného repozitára [MarekVatrt/SMVIT](https://github.com/MarekVatrt/SMVIT).
 
 | Čo | Kde |

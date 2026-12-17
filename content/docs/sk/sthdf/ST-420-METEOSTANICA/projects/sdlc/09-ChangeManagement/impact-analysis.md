@@ -139,6 +139,5 @@ fm_reserved2: ""
 | CR | Rozsah | Čas | Náklady | Riziko | Kvalita |
 |----|--------|-----|---------|--------|---------|
 | CR-01 | zmena zapojenia + `#define` pinov | nízky | 0 € | voľba boot pinu môže zablokovať štart | splní FR-01 |
-| CR-02 | nový modul v kóde, napájanie pásika | stredný | zdroj 5V | odber prúdu, rušenie | splní FR-05 |
 
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

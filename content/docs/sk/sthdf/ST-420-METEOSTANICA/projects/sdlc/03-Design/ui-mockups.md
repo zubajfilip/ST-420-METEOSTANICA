@@ -136,26 +136,67 @@ fm_reserved2: ""
 
 # 🎨 UI Mockups
 
-Displej 320×240 na šírku. Navigácia: **BTN 1** Senzory · **BTN 2** Predpoveď · **BTN 3** Nastavenia · **BTN 4 / stlačenie enkodéra** Potvrdiť.
+Displej 2,8" ILI9341, 320×240 px na šírku. Navigácia: **K1** Senzory · **K2** Predpoveď ·
+**K3** Nastavenia · **K4 / stlačenie enkodéra** Potvrdiť.
+
+> ℹ️ **Inverzné farby:** náš displej zobrazuje farby invertovane (ako pri
+> `tft.invertDisplay(true)`). Kód kreslí tmavé pozadie a farby `TFT_DARKGREEN`, `TFT_NAVY`,
+> `TFT_DARKCYAN`, na displeji však vidno biele pozadie, ružovú, svetložltú a lososovú.
+> Svetlé pozadie je cez deň dobre čitateľné, preto sme to tak nechali.
+> Náhľady nižšie zodpovedajú tomu, čo je reálne vidno na displeji (pripravil Marek Vatrt).
 
 | Obrazovka | Obsah |
 |-----------|-------|
-| **SENSORS** | hlavička „WEATHER STATION“, 2 karty OUTSIDE (zelená) / INSIDE (modrá) s teplotou a vlhkosťou |
+| **SENSORS** | hlavička „WEATHER STATION“, 2 karty OUTSIDE / INSIDE s teplotou a vlhkosťou |
 | **WEATHER** | „&lt;MESTO&gt; FORECAST“, 3 riadky: čas, teplota, popis, vlhkosť, šanca dažďa, vietor |
 | **SETTINGS** | 2 karty: Okresné mesto, Screensaver; výber enkodérom |
-| **Podmenu** | zoznam možností (4 viditeľné), označenie `[ACTIVE]` |
+| **Podmenu** | zoznam možností (4 viditeľné), poradie „5/71“, označenie `[ACTIVE]` |
 | **SAVER** | poskakujúci text „WEATHER“ |
 | **ERROR** | chybová hláška (Wi-Fi / HTTP / JSON) |
 
-## Cieľový vzhľad zariadenia
-![Možný vzhľad meteostanice](../../../img/possible_vyzor.jpg)
+## 1. Hlavná obrazovka – senzory (`PAGE_SENSORS`)
 
-> Obrázok vyššie je vizualizácia cieľového vzhľadu.
+![Obrazovka senzorov – karty OUTSIDE a INSIDE](../../../img/obrazovky/tft-sensors.svg)
+
+Dve karty s teplotou a vlhkosťou. Pri obnove hodnôt sa neprekresľuje celý displej, len
+obdĺžniky s číslami (`updateSensorCardValues()`), takže obrazovka nebliká.
+
+## 2. Predpoveď počasia (`PAGE_WEATHER`)
+
+![Obrazovka predpovede – tri trojhodinové intervaly](../../../img/obrazovky/tft-weather.svg)
+
+Tri najbližšie trojhodinové intervaly z OpenWeatherMap: čas, teplota, popis počasia
+(anglicky, `lang=en`), vlhkosť, pravdepodobnosť dažďa a rýchlosť vetra. K2 predpoveď obnoví.
+
+## 3. Nastavenia – hlavný zoznam (`SETTINGS_MAIN_LIST`)
+
+![Nastavenia – hlavný zoznam](../../../img/obrazovky/tft-settings.svg)
+
+Aktívna položka má modrý rámik. Otáčaním enkodéra sa vyberá položka, K4 otvorí jej hodnoty.
+V päte je diagnostika enkodéra (`CLK` / `DT`).
+
+## 4. Nastavenia – výber hodnoty (`SETTINGS_EDIT_VALUE`)
+
+![Nastavenia – výber okresného mesta](../../../img/obrazovky/tft-settings-mesto.svg)
+
+Zoznam 71 okresných miest (naraz 4 riadky), kurzor je modrý, aktuálne zvolená hodnota má
+štítok `[ACTIVE]`. K4 alebo stlačenie enkodéra výber uloží.
+
+## 5. Šetrič obrazovky (`PAGE_SAVER`)
+
+![Šetrič obrazovky – pohyblivý nápis WEATHER](../../../img/obrazovky/tft-saver.svg)
+
+Po nečinnosti (10 / 20 / 60 s, alebo vypnutý) sa nápis „WEATHER“ odráža od okrajov.
+Ľubovoľné tlačidlo alebo enkodér ho zruší.
+
+## 6. Chybová obrazovka (`PAGE_ERROR`)
+
+![Chybová obrazovka – zlyhanie Wi-Fi](../../../img/obrazovky/tft-error.svg)
+
+Zobrazí sa pri chybe Wi-Fi, HTTP alebo JSON. K1 vráti senzory, K2 skúsi predpoveď znova.
 
 ## Reálny prototyp
 ![Prototyp zhora – displej vo veku krabičky](../../../img/zariadenie-vrch.jpg)
-
-> ✏️ Fotky jednotlivých obrazoviek (SENSORS, WEATHER, SETTINGS, SAVER) na zapnutom zariadení ešte chýbajú.
 
 Prechody medzi obrazovkami: [🔀 Softvérové diagramy](./software-diagrams.md).
 

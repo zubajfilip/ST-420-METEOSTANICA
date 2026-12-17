@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="440" height="370" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 220 185" style="background:#0f172a" xmlns="http://www.w3.org/2000/svg"><rect width="220" height="185" rx="10" fill="#0f172a"/>
+              <defs>
+                <linearGradient id="tempGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#f8fafc"/>
+                  <stop offset="35%" stop-color="#38bdf8"/>
+                  <stop offset="70%" stop-color="#f59e0b"/>
+                  <stop offset="100%" stop-color="#ef4444"/>
+                </linearGradient>
+              </defs>
+
+              
+              <rect x="48" y="18" width="124" height="86" rx="8" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+              <rect x="58" y="27" width="82" height="50" rx="4" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
+              <text x="99" y="48" fill="#ffffff" font-size="12" font-family="sans-serif" font-weight="bold" text-anchor="middle">24.5 °C</text>
+              <text x="99" y="63" fill="#6ee7b7" font-size="7.5" font-family="sans-serif" text-anchor="middle">OUTSIDE TEMP</text>
+              <rect x="62" y="84" width="16" height="8" rx="2" fill="#475569"/>
+              <rect x="82" y="84" width="16" height="8" rx="2" fill="#475569"/>
+              <rect x="102" y="84" width="16" height="8" rx="2" fill="#475569"/>
+              <rect x="122" y="84" width="16" height="8" rx="2" fill="#475569"/>
+
+              
+              <path d="M 110 104 L 110 124" stroke="#94a3b8" stroke-width="2" stroke-dasharray="2,2"/>
+
+              
+              <rect x="10" y="124" width="200" height="22" rx="5" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+              <rect x="14" y="128" width="192" height="14" rx="3" fill="url(#tempGrad)"/>
+
+              
+              <circle cx="24" cy="135" r="3" fill="#ffffff" opacity="0.8"/>
+              <circle cx="48" cy="135" r="3" fill="#ffffff" opacity="0.7"/>
+              <circle cx="72" cy="135" r="3" fill="#ffffff" opacity="0.6"/>
+              <circle cx="96" cy="135" r="3" fill="#ffffff" opacity="0.6"/>
+              <circle cx="120" cy="135" r="3" fill="#ffffff" opacity="0.6"/>
+              <circle cx="144" cy="135" r="3" fill="#ffffff" opacity="0.6"/>
+              <circle cx="168" cy="135" r="3" fill="#ffffff" opacity="0.6"/>
+              <circle cx="192" cy="135" r="3" fill="#ffffff" opacity="0.7"/>
+
+              
+              <text x="16" y="162" fill="#f8fafc" font-size="8.5" font-family="sans-serif" font-weight="bold">-10°C</text>
+              <text x="110" y="162" fill="#94a3b8" font-size="8" font-family="sans-serif" text-anchor="middle">LED PÁSIK</text>
+              <text x="204" y="162" fill="#fca5a5" font-size="8.5" font-family="sans-serif" font-weight="bold" text-anchor="end">+40°C</text>
+            </svg>

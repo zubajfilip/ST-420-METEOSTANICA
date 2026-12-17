@@ -142,10 +142,9 @@ fm_reserved2: ""
 |----|------------|------|
 | FR-01 | Meranie teploty a vlhkosti z 2 senzorov DHT22 (dnu / vonku) | ⚠️ |
 | FR-02 | Stiahnutie predpovede pre zvolené mesto tlačidlom (API) | ✅ |
-| FR-03 | Výber mesta (12 okresných miest SR) v nastaveniach | ✅ |
+| FR-03 | Výber mesta (71 okresných miest SR) v nastaveniach | ✅ |
 | FR-04 | Navigácia v menu otočným enkodérom, potvrdenie tlačidlom | ✅ |
-| FR-05 | Vizualizácia teploty LED pásikom (farba + počet diód), prepínanie zdroja dnu/vonku/API | 🚧 |
-| FR-06 | Screensaver po nečinnosti s nastaviteľným časom | ✅ |
+| FR-05 | Screensaver po nečinnosti s nastaviteľným časom | ✅ |
 
 ## Nefunkčné požiadavky
 - Lacný hardvér (jednotky eur za komponent), open-source.

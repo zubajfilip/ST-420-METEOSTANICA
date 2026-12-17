@@ -142,5 +142,6 @@ fm_reserved2: ""
 - [🔩 Hardvér zariadenia](./hardware.md) – súčiastky, fotky prototypu, pinout, napájanie
 - [🔌 Schéma zapojenia](./wiring-diagram.md) – nákres a diagram zapojenia
 - [🔀 Softvérové diagramy](./software-diagrams.md) – stavy obrazoviek, tok `loop()`, ISR, API
+- [🧪 Návrhové iterácie](./design-iterations.md) – zamietnuté koncepty V1–V4 a finálna verzia V5
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

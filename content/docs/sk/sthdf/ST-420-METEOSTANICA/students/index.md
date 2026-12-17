@@ -153,16 +153,16 @@ Toto je rozcestník k tvojim povinným výstupom pre tento predmet.
 > procesom) — podľa pokynov kurzu.
 
 ## Rýchly checklist
-- [ ] About Me vyplnené
-- [ ] Knowledge Contribution (KNIFE) publikované / referencované
+- [x] About Me vyplnené
+- [x] Knowledge Contribution (KNIFE) – rotary encoder na ESP32
 - [ ] Project Summary schválené vyučujúcim
-- [ ] Project Outcomes doplnené o odkazy (repo, video, demo)
-- [ ] Pitch hotový (5–7 min)
-- [ ] Finálna prezentácia hotová (10–12 min)
-- [ ] Reflexia pridaná
+- [x] Project Outcomes s odkazom na repozitár (video a demo pribudnú)
+- [x] Pitch hotový (5–7 min, 2026-12-14)
+- [ ] Finálna prezentácia (10–12 min) – pripravená, prezentuje sa v januári 2027
+- [ ] Reflexia – po ukončení projektu (január 2027)
 
 ## Ako pracovať (mini-návod)
-1. Otvor príslušnú stránku vyššie a doplň obsah.
+1. Otvor príslušnú stránku vyššie a uprav obsah.
 2. Pridaj odkazy na repozitár, video a demo (ak máš).
 3. Ulož zmeny, commitni a pushni:
    ```bash

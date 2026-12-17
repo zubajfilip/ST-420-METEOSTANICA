@@ -138,7 +138,7 @@ fm_reserved2: ""
 
 | Dátum | Aktivita | Kto |
 |-------|----------|-----|
-| 2026-11-02 | Návrh projektu, README, prvý firmware (OLED, DHT22, LED, Open-Meteo) | tím |
+| 2026-11-02 | Návrh projektu, README, prvý firmware (OLED, DHT22, Open-Meteo) | tím |
 | 2026-11-02 | Bloková schéma a vizualizácia cieľového vzhľadu | Filip Zubaj |
 | 2026-11-15 | Prechod na TFT displej a OpenWeather API | Marek Vatrt |
 | 2026-11-16 | Enkodér na prerušeniach, nastavenia, screensaver | Marek Vatrt |

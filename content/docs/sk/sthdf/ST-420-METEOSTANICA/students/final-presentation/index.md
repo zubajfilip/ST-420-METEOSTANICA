@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "final presentation"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Final Presentation – ESP32 Smart Meteostanica (PRJ 420)"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -135,16 +135,15 @@ fm_reserved2: ""
 
 # 🎬 Final Presentation – ESP32 Smart Meteostanica
 
-> Osnova finálnej prezentácie. Stav k 2026-12-15 – pred prezentáciou aktualizovať
-> tabuľku stavu a doplniť demo video.
+> Osnova finálnej prezentácie. Stav k 2026-12-17.
 
 ## 🔖 Stav projektu
 
 | Funguje ✅ | Nefunguje / chýba ⚠️ |
 |-----------|----------------------|
 | TFT displej 320×240, stránky Senzory / Predpoveď / Nastavenia / Screensaver | 2× DHT22 – zobrazujú sa simulované hodnoty (konflikt pinov s enkodérom) |
-| 4 tlačidlá K1–K4 a rotary enkodér (prerušenia + debounce) | LED pásik nie je v aktuálnom prototype |
-| Predpoveď z OpenWeather pre 12 okresných miest | nastavenia sa po reštarte nezachovajú |
+| 4 tlačidlá K1–K4 a rotary enkodér (prerušenia + debounce) | nastavenia sa po reštarte nezachovajú |
+| Predpoveď z OpenWeather pre 71 okresných miest | |
 | Zostavenie do krabičky, napájanie cez USB | |
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
@@ -165,7 +164,7 @@ fm_reserved2: ""
 | ![Prototyp zhora](../../img/zariadenie-vrch.jpg) | ![Prototyp z boku](../../img/zariadenie-bok.jpg) |
 
 - Repozitár: [github.com/zubajfilip/ST-420-METEOSTANICA](https://github.com/zubajfilip/ST-420-METEOSTANICA)
-- ✏️ Doplniť: demo video a fotky obrazoviek na zapnutom zariadení.
+- Ukážka na prezentácii: živé demo zariadenia (K1 senzory → K2 predpoveď → K3 nastavenia → zmena mesta).
 
 ## 🧭 Porovnanie s Project Summary
 
@@ -174,13 +173,17 @@ fm_reserved2: ""
 | 2× DHT22 dnu / vonku | senzory osadené, zatiaľ nefunkčné |
 | Predpoveď cez API | ✅ OpenWeather, výber mesta v nastaveniach |
 | TFT displej + ovládanie enkodérom a tlačidlami | ✅ |
-| LED pásik s farbou podľa teploty | ❌ len v prvej verzii firmvéru (OLED) |
 | Rozšírenia (LDR, PIR, BMP280) | plán do budúcna |
+
+## 🖥️ Prezentácia
+
+📄 [Slajdy prezentácie (PDF)](./smart-meteostanica-st-420.pdf) – východisko, cieľová skupina, hardvér,
+zapojenie, iterácie návrhu, obrazovky displeja a ďalší vývoj.
 
 ## 🎤 Návrh scenára (10–12 min)
 1. Problém a cieľ (1 min)
 2. Ukážka zariadenia naživo: K1 senzory → K2 predpoveď → K3 zmena mesta enkodérom (3 min)
-3. Hardvér a zapojenie (2 min)
+3. Hardvér, zapojenie a iterácie návrhu V1–V5 (2 min)
 4. Softvér: stavový diagram, prerušenie enkodéra (2 min)
 5. Čo nefunguje, prečo a ako to opravíme (1 min)
 6. Lessons learned a ďalšie kroky (1 min)

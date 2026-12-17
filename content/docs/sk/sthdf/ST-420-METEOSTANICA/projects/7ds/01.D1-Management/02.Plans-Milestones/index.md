@@ -139,13 +139,44 @@ fm_reserved2: ""
 | Míľnik | Termín | Stav |
 |--------|--------|------|
 | Návrh projektu, bloková schéma, README | 2026-11-02 | ✅ |
-| Prvý firmware (OLED, DHT22, LED, API) | 2026-11-02 | ✅ |
+| Prvý firmware (OLED, DHT22, API) | 2026-11-02 | ✅ |
 | TFT displej + OpenWeather | 2026-11-15 | ✅ |
 | Enkodér, nastavenia, screensaver | 2026-11-16 | ✅ |
 | Funkčné DHT22 (CR-01) | 2026-11-30 | ⏳ |
-| LED pásik v TFT verzii (CR-02) | 2026-12-14 | ⏳ |
-| Krabička / finálne zostavenie | 2026-12-20 | ⏳ |
+| Krabička / finálne zostavenie | 2026-12-15 | ✅ |
 | Pitch | 2026-12-14 | ⏳ |
 | Finálna prezentácia | január 2027 | ⏳ |
+
+## Harmonogram (Gantt)
+
+![Harmonogram projektu](../../../../img/diagramy/harmonogram.png)
+
+Sivé = hotové, červené = po termíne (CR-01 DHT22), červená zvislá čiara = dnešok.
+
+<details>
+<summary>Zdrojový kód diagramu (Mermaid) – Harmonogram</summary>
+
+```mermaid
+gantt
+    title Harmonogram projektu ESP32 Smart Meteostanica
+    dateFormat YYYY-MM-DD
+    axisFormat %d.%m.
+    todayMarker stroke-width:3px,stroke:#ef4444
+    section Návrh a dokumentácia
+    Návrh projektu, README, bloková schéma      :done, n1, 2026-11-02, 1d
+    SDLC, 7Ds, KNIFE, diagramy                   :done, n2, 2026-11-16, 2026-12-17
+    section Firmware
+    v1 – OLED, DHT22, Open-Meteo                 :done, f1, 2026-11-02, 1d
+    v2 – TFT ILI9341, OpenWeather                :done, f2, 2026-11-03, 2026-11-15
+    v3 – TFT_eSPI, enkodér, nastavenia           :done, f3, 2026-11-15, 2026-11-16
+    Funkčné DHT22 (CR-01)                        :crit, f4, 2026-11-17, 2026-11-30
+    section Hardvér
+    Zostavenie do krabičky                       :done, h1, 2026-11-17, 2026-12-15
+    section Prezentácia
+    Pitch                                        :milestone, p1, 2026-12-14, 0d
+    Finálna prezentácia (január 2027)            :p2, 2027-01-04, 2027-01-29
+```
+
+</details>
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

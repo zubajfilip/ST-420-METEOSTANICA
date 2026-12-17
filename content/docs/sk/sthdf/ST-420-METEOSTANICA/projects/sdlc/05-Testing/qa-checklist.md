@@ -142,7 +142,6 @@ fm_reserved2: ""
 - [ ] Žiadne dva komponenty na rovnakom GPIO
 - [ ] Všetky obrazovky sa korektne prekreslia (žiadne zvyšky textu)
 - [ ] Chybové stavy (Wi-Fi, HTTP, JSON) zobrazia zrozumiteľnú hlášku
-- [ ] LED pásik má samostatné 5V napájanie a spoločnú zem s ESP32
 - [ ] Dlhodobý beh (≥ 1 h) bez reštartu / zamrznutia
 
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

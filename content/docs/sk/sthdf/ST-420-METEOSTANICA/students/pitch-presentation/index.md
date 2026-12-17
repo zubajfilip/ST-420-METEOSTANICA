@@ -142,8 +142,8 @@ fm_reserved2: ""
   rýchlo a vizuálne, keď ráno vstaneme.
 
 ## 2. Riešenie
-- Lacná smart meteostanica na ESP32: 2× DHT22 (dnu/vonku), online predpoveď cez API,
-  farebný TFT displej a LED pásik, ktorý farbou povie, či vonku mrzne alebo je na kraťasy.
+- Lacná smart meteostanica na ESP32: 2× DHT22 (dnu/vonku), online predpoveď cez API
+  a farebný TFT displej, ktorý na prvý pohľad povie, či vonku mrzne alebo je na kraťasy.
 
 ## 3. Hodnota
 - Študenti a začiatočníci s IoT – praktická ukážka senzorov, API a UI na mikrokontroléri.
@@ -166,9 +166,7 @@ fm_reserved2: ""
 2. **Riešenie** – ESP32 meteostanica (fotka/vizualizácia nižšie).
 3. **Trh / Kontext** – IoT začiatočníci, makeri, domácnosti.
 4. **Tím** – kto čo robí.
-5. **Výzva** – čo potrebujeme dokončiť (DHT22, LED pásik, krabička).
-
-![Možný vzhľad](../../img/possible_vyzor.jpg)
+5. **Výzva** – čo potrebujeme dokončiť (DHT22, krabička).
 
 Reálny prototyp (december 2026):
 

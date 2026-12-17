@@ -144,7 +144,7 @@ fm_reserved2: ""
 - Board package **esp32 by Espressif Systems** (Boards Manager)
 - Knižnice z Library Manager: `TFT_eSPI`, `ArduinoJson`
   (pre staršie verzie aj `Adafruit GFX`, `Adafruit ILI9341`, `Adafruit SSD1306`,
-  `DHT sensor library`, `Adafruit Unified Sensor`, `Adafruit NeoPixel`)
+  `DHT sensor library`, `Adafruit Unified Sensor`)
 - Bezplatný API kľúč z [openweathermap.org](https://openweathermap.org/api)
 
 ## Postup

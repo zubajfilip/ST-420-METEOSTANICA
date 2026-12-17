@@ -143,7 +143,6 @@ fm_reserved2: ""
 | ESP32 DevKit (ESP-WROOM-32, 38-pin) | mikrokontrolér + Wi-Fi |
 | 2× DHT22 | teplota a vlhkosť dnu / vonku |
 | 2.8" 240×320 SPI TFT (ILI9341) | hlavný displej (v1 používala OLED SSD1306 128×64) |
-| LED pásik WS2812B | farebná vizualizácia teploty |
 | Rotary encoder KY-040 | navigácia v menu |
 | 4× tlačidlo | prepínanie stránok, API, nastavenia, potvrdenie |
 
@@ -156,7 +155,6 @@ fm_reserved2: ""
 | Adafruit GFX + Adafruit ILI9341 | driver TFT vo verzii `kodik` |
 | Adafruit SSD1306 | OLED vo verzii v1 |
 | DHT sensor library + Adafruit Unified Sensor | čítanie DHT22 |
-| Adafruit NeoPixel | LED pásik WS2812B |
 
 ## API
 - [OpenWeather 5-day / 3-hour forecast](https://openweathermap.org/forecast5) – vyžaduje bezplatný API kľúč.
