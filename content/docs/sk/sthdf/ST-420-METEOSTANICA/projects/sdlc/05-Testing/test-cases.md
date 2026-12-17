@@ -136,14 +136,16 @@ fm_reserved2: ""
 
 # ✅ Test Cases
 
+Všetky scenáre sa vykonávajú **manuálne** na zariadení (K1–K4 = tlačidlá, SW = stlačenie enkodéra).
+
 | ID | Názov | Kroky | Očakávaný výsledok |
 |----|-------|-------|--------------------|
 | TC-01 | Štart | zapnúť ESP32 | Serial: `Ready. Initial CLK=… DT=…`, zobrazí sa stránka SENSORS |
-| TC-02 | Stránka senzorov | stlačiť BTN 1 | 2 karty OUTSIDE / INSIDE s teplotou a vlhkosťou |
+| TC-02 | Stránka senzorov | stlačiť K1 | 2 karty OUTSIDE / INSIDE s teplotou a vlhkosťou |
 | TC-03 | Reálne DHT22 | zohriať senzor v ruke | teplota na karte stúpne |
-| TC-04 | Predpoveď | stlačiť BTN 2 (Wi-Fi dostupná) | 3 periódy predpovede pre zvolené mesto |
-| TC-05 | Chyba Wi-Fi | zlé SSID, stlačiť BTN 2 | po ~15 s „WEATHER ERROR – WiFi connection failed“ |
-| TC-06 | Zmena mesta | BTN 3 → enkodér na „Okresné mesto“ → BTN 4 → vybrať Košice → BTN 4 → BTN 2 | predpoveď pre Košice |
+| TC-04 | Predpoveď | stlačiť K2 (Wi-Fi dostupná) | 3 periódy predpovede pre zvolené mesto |
+| TC-05 | Chyba Wi-Fi | zlé SSID, stlačiť K2 | po ~15 s „WEATHER ERROR – WiFi connection failed“ |
+| TC-06 | Zmena mesta | K3 → enkodér na „Okresné mesto“ → K4 → vybrať Kosice → K4 → K2 | predpoveď pre Košice |
 | TC-07 | Enkodér | otočiť o 1 klik v podmenu | kurzor sa posunie presne o 1 položku |
 | TC-08 | Screensaver | nastaviť 10 s, nechať bez dotyku | po 10 s screensaver, ľubovoľné tlačidlo ho zruší |
 

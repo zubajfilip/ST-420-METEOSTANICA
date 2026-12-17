@@ -138,6 +138,6 @@ fm_reserved2: ""
 
 - 3D tlač krabičky
 - Tlačený / online návod na zostavenie
-- Cieľová cena kitu pod 40 € (komponenty ~31 €)
+- Cieľová cena kitu pod 40 € (komponenty 35 €)
 
 [↩️ Späť](../index.md)

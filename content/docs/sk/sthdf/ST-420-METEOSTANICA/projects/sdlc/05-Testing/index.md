@@ -136,6 +136,25 @@ fm_reserved2: ""
 
 # 05 Testing
 
+## Prístup k testovaniu
+
+Všetky funkcionality sme testovali **manuálne** priamo na prototype – zapojenom na
+breadboarde a neskôr zostavenom v krabičke. Každý scenár sme prešli ručne (tlačidlá,
+enkodér, Wi-Fi, predpoveď, nastavenia, šetrič) a výsledok sme overili pohľadom na displej
+a výpisom zo Serial monitora v Arduino IDE.
+
+**Automatizované testy (unit testy, CI) sme nerobili.** Firmvér je jeden Arduino sketch
+úzko previazaný s hardvérom (displej, prerušenie enkodéra, tlačidlá, Wi-Fi), takže
+automatizácia by si vyžadovala simuláciu hardvéru alebo testovací stend. Pri rozsahu
+projektu bol ručný test na skutočnom zariadení rýchlejší a spoľahlivejší.
+
+| | Manuálne testovanie | Automatizované testy |
+|---|---|---|
+| Rozsah | všetky funkcionality (TC-01 – TC-08) | – |
+| Kde | reálny prototyp ESP32 + TFT + enkodér + tlačidlá | – |
+| Ako | ručné kroky podľa test cases, kontrola displeja a Serial monitora | – |
+| Kto | Marek Vatrt (hardvér a firmvér), Filip Zubaj (záznam výsledkov) | – |
+
 - [✅ Test Cases](./test-cases.md)
 - [🧪 QA Checklist](./qa-checklist.md)
 - [📊 Test Results](./test-results.md)

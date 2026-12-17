@@ -188,13 +188,13 @@ Na fotkách je vidieť:
 
 | Súčiastka | Odhad ceny |
 |-----------|-----------:|
-| ESP32 DevKit (USB-C) | ~6 € |
-| 2.8" SPI TFT ILI9341 | ~8 € |
-| 4-tlačidlový modul | ~1 € |
-| Rotary enkodér | ~1 € |
-| 2× DHT22 | ~6 € |
-| Krabička, káble, skrutky | ~4 € |
-| **Spolu** | **~26 €** |
+| ESP32 DevKit (USB-C) | 8 € |
+| 2.8" SPI TFT ILI9341 | 10 € |
+| 4-tlačidlový modul | 2 € |
+| Rotary enkodér | 2 € |
+| 2× DHT22 | 8 € |
+| Krabička, breadboard, káble, skrutky | 5 € |
+| **Spolu** | **35 €** |
 
 Ceny sú orientačné podľa bežných e-shopov (AliExpress / SK predajcovia).
 

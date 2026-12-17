@@ -136,7 +136,8 @@ fm_reserved2: ""
 
 # 📊 Test Results
 
-Stav k 2026-11-16 (podľa vývoja firmvéru; formálne testovanie ešte prebehne).
+Všetky testy boli vykonané **manuálne** na prototype; automatizované testy nemáme
+(zdôvodnenie: [05 Testing](./index.md)).
 
 | ID | Výsledok | Poznámka |
 |----|----------|----------|
@@ -149,7 +150,7 @@ Stav k 2026-11-16 (podľa vývoja firmvéru; formálne testovanie ešte prebehne
 | TC-07 | ✅ | po prechode na ISR s debounce |
 | TC-08 | ✅ | |
 
-> Testy prebiehali priebežne počas vývoja (november 2026) na prototype na breadboarde – hardvér
+> Ručné testy prebiehali priebežne počas vývoja (november 2026) na prototype na breadboarde – hardvér
 > testoval Marek Vatrt, dokumentáciu výsledkov spracoval Filip Zubaj. Formálne
 > pretestovanie celej sady je naplánované po oprave DHT22 (CR-01).
 

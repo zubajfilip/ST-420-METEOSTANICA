@@ -142,6 +142,6 @@ fm_reserved2: ""
 | Úspešné test cases (TC-01 – TC-08) | 8 / 8 | 6 / 8 |
 | Presnosť enkodéra | 1 klik = 1 krok | ✅ |
 | Čas od stlačenia BTN 2 po zobrazenie predpovede | < 5 s pri pripojenej Wi-Fi | ✅ |
-| Cena komponentov | < 40 € | ~31 € (odhad) |
+| Cena komponentov | < 40 € | 35 € |
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

@@ -136,8 +136,11 @@ fm_reserved2: ""
 
 # D6 – Verification & Testing
 
-- [Test Cases](../../sdlc/05-Testing/test-cases.md) – 9 scenárov
-- [Test Results](../../sdlc/05-Testing/test-results.md) – 6 úspešných, 1 neúspešný (DHT22), 2 čakajú
+Všetky funkcionality sme otestovali **manuálne** na reálnom prototype, automatizované testy
+sme nerobili – podrobnosti v [05 Testing](../../sdlc/05-Testing/index.md).
+
+- [Test Cases](../../sdlc/05-Testing/test-cases.md) – 8 scenárov
+- [Test Results](../../sdlc/05-Testing/test-results.md) – 6 úspešných, 1 neúspešný (DHT22), 1 čaká
 - [QA Checklist](../../sdlc/05-Testing/qa-checklist.md)
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

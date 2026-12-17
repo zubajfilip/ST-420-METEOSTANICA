@@ -147,15 +147,15 @@ fm_reserved2: ""
 - OpenWeather API je pre tento rozsah zdarma.
 | Komponent | Odhad ceny |
 |-----------|-----------:|
-| ESP32 DevKit (ESP-WROOM-32) | ~6 € |
-| 2× DHT22 | ~6 € |
-| 2.8" SPI TFT ILI9341 | ~8 € |
-| Rotary encoder KY-040 | ~1 € |
-| 4× tlačidlo | ~1 € |
-| Breadboard, káble, rezistory | ~4 € |
-| **Spolu** | **~26 €** |
+| ESP32 DevKit (ESP-WROOM-32) | 8 € |
+| 2× DHT22 | 8 € |
+| 2.8" SPI TFT ILI9341 | 10 € |
+| Rotary encoder KY-040 | 2 € |
+| 4× tlačidlo | 2 € |
+| Krabička, breadboard, káble, rezistory | 5 € |
+| **Spolu** | **35 €** |
 
-_Orientačný odhad podľa bežných cien v e-shopoch; krabička (3D tlač) a napájací zdroj nie sú zahrnuté._
+_Ceny podľa bežných e-shopov; napájací USB adaptér a plánovaný 3D tlačený kryt nie sú zahrnuté._
 
 ## Organizačná
 - Tím 2 ľudí: Marek Vatrt (hardvér, firmware), Filip Zubaj (návrh, diagramy, dokumentácia); spoločný GitHub repozitár.
