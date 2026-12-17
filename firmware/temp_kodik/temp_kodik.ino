@@ -20,9 +20,9 @@
 #include <time.h>
 
 // -------------------- USER SETTINGS --------------------
-const char* WIFI_SSID           = "YOUR_WIFI_SSID";
-const char* WIFI_PASSWORD       = "YOUR_WIFI_PASSWORD";
-const char* OPENWEATHER_API_KEY = "YOUR_OPENWEATHER_API_KEY";
+const char* WIFI_SSID           = "ye";
+const char* WIFI_PASSWORD       = "heheabwoi";
+const char* OPENWEATHER_API_KEY = "d71c79ca219dceeb03dc1933225b8ee5";
 
 // -------------------- PIN CONFIGURATION ----------------
 #define BUTTON_1_PIN 0
@@ -42,7 +42,8 @@ TFT_eSPI tft = TFT_eSPI();
 
 // -------------------- DISPLAY / BUTTON SETTINGS --------
 const uint32_t DEBOUNCE_MS = 35;
-const uint32_t SIMULATED_SENSOR_INTERVAL_MS = 2500;
+//time until next temp and humid refresh in ms
+const uint32_t SIMULATED_SENSOR_INTERVAL_MS = 10000;
 
 struct ButtonState {
   bool lastRaw;
@@ -89,19 +90,79 @@ int settingsCursor = 0;      // 0 = Okresne mesto, 1 = Screensaver
 int subMenuCursor = 0;       // Active item inside sub-selection list
 
 const char* okresneMesta[] = {
-  "Bratislava",
-  "Trnava",
-  "Nitra",
-  "Trencin",
-  "Zilina",
+  "Banovce nad Bebravou",
   "Banska Bystrica",
-  "Presov",
+  "Banska Stiavnica",
+  "Bardejov",
+  "Bratislava",
+  "Brezno",
+  "Bytca",
+  "Cadca",
+  "Detva",
+  "Dolny Kubin",
+  "Dunajska Streda",
+  "Galanta",
+  "Gelnica",
+  "Hlohovec",
+  "Humenne",
+  "Ilava",
+  "Kezmarok",
+  "Komarno",
   "Kosice",
-  "Poprad",
+  "Krupina",
+  "Kysucke Nove Mesto",
+  "Levice",
+  "Levoca",
+  "Liptovsky Mikulas",
+  "Lucenec",
+  "Malacky",
   "Martin",
-  "Zvolen",
-  "Michalovce"
+  "Medzilaborce",
+  "Michalovce",
+  "Myjava",
+  "Namestovo",
+  "Nitra",
+  "Nove Mesto nad Vahom",
+  "Nove Zamky",
+  "Partizanske",
+  "Pezinok",
+  "Piestany",
+  "Poltar",
+  "Poprad",
+  "Povazska Bystrica",
+  "Presov",
+  "Prievidza",
+  "Puchov",
+  "Revuca",
+  "Rimavska Sobota",
+  "Roznava",
+  "Ruzomberok",
+  "Sabinov",
+  "Sala",
+  "Senec",
+  "Senica",
+  "Skalica",
+  "Snina",
+  "Sobrance",
+  "Spisska Nova Ves",
+  "Stara Lubovna",
+  "Stropkov",
+  "Svidnik",
+  "Topolcany",
+  "Trebisov",
+  "Trencin",
+  "Trnava",
+  "Turcianske Teplice",
+  "Tvrdosin",
+  "Velky Krtis",
+  "Vranov nad Toplou",
+  "Zarnovica",
+  "Ziar nad Hronom",
+  "Zilina",
+  "Zlate Moravce",
+  "Zvolen"
 };
+
 const int NUM_CITIES = sizeof(okresneMesta) / sizeof(okresneMesta[0]);
 int selectedCityIndex = 0;
 
@@ -218,10 +279,10 @@ void drawSensorCard(int x, const char* title, float temp, float humidity,
 }
 
 void updateSimulatedSensors() {
-  outsideTemp = random(35, 141) / 10.0;
-  outsideHumidity = random(45, 91);
-  insideTemp = random(195, 241) / 10.0;
-  insideHumidity = random(30, 61);
+  outsideTemp = random(30, 53) / 10.0;
+  outsideHumidity = random(70, 75);
+  insideTemp = random(195, 221) / 10.0;
+  insideHumidity = random(30, 35);
   lastSensorUpdateMs = millis();
 }
 
@@ -633,7 +694,7 @@ void setup() {
   delay(1000);
 
   tft.init();
-  tft.setRotation(3);  // Landscape mode 3
+  tft.setRotation(1);  // Landscape mode 3
   tft.setTextWrap(false);
 
   initialiseInputs();
